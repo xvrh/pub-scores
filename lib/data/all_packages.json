@@ -349427,7 +349427,7 @@
       "pub": {
         "likeCount": 140,
         "grantedPoints": 140,
-        "downloadCount30Days": 772,
+        "downloadCount30Days": 767,
         "lastUpdated": "2026-08-08T19:42:21.049284Z"
       },
       "github": {
@@ -349440,7 +349440,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 87,
+        "downloadCount30Days": 81,
         "lastUpdated": "2023-06-07T07:01:19.808457Z"
       },
       "github": {
@@ -349453,7 +349453,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 160,
-        "downloadCount30Days": 44,
+        "downloadCount30Days": 62,
         "lastUpdated": "2026-07-19T15:11:11.098767Z"
       },
       "github": {
@@ -349466,7 +349466,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 15,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 83,
         "lastUpdated": "2021-01-29T03:48:32.260348Z"
       }
     },
@@ -349474,7 +349474,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 20,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 50,
         "lastUpdated": "2020-05-11T04:59:56.293951Z"
       },
       "github": {
@@ -349487,25 +349487,25 @@
       "pub": {
         "likeCount": 51,
         "grantedPoints": 140,
-        "downloadCount30Days": 46,
+        "downloadCount30Days": 244,
         "lastUpdated": "2022-12-27T18:17:12.711895Z"
       },
       "github": {
         "slug": "Rodiii/flutter_firebase_picture_uploader",
         "starCount": 13,
-        "forkCount": 18
+        "forkCount": 17
       }
     },
     "firebase_platform_dependencies": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 7,
+        "downloadCount30Days": 23,
         "lastUpdated": "2020-09-01T09:48:20.486747Z"
       },
       "github": {
         "slug": "fluttercommunity/firebase_dart_sdk",
-        "starCount": 80,
+        "starCount": 82,
         "forkCount": 20
       }
     },
@@ -349513,7 +349513,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 50,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 52,
         "lastUpdated": "2022-04-27T13:58:49.307338Z"
       },
       "github": {
@@ -349526,7 +349526,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 38,
+        "downloadCount30Days": 99,
         "lastUpdated": "2026-07-03T06:45:35.412082Z"
       },
       "github": {
@@ -349539,7 +349539,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 110,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 117,
         "lastUpdated": "2022-09-22T05:02:05.670138Z"
       },
       "github": {
@@ -349552,7 +349552,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 62,
         "lastUpdated": "2026-03-06T04:12:33.236243Z"
       },
       "github": {
@@ -349565,7 +349565,7 @@
       "pub": {
         "likeCount": 17,
         "grantedPoints": 140,
-        "downloadCount30Days": 40,
+        "downloadCount30Days": 148,
         "lastUpdated": "2024-12-11T01:49:23.555965Z"
       },
       "github": {
@@ -349578,7 +349578,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 53,
         "lastUpdated": "2025-01-08T02:52:25.492503Z"
       }
     },
@@ -349586,41 +349586,67 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 110,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 50,
         "lastUpdated": "2024-03-15T05:38:30.772079Z"
       }
     },
     "firebase_remote_config": {
       "pub": {
-        "likeCount": 655,
+        "likeCount": 657,
         "grantedPoints": 160,
-        "downloadCount30Days": 1379309,
-        "lastUpdated": "2026-10-23T08:46:23.684655Z"
+        "downloadCount30Days": 1565595,
+        "lastUpdated": "2026-12-14T15:07:05.748610Z"
       },
       "github": {
         "slug": "firebase/flutterfire",
-        "starCount": 9265,
-        "forkCount": 4126
+        "starCount": 9287,
+        "forkCount": 4137
+      }
+    },
+    "firebase_remote_config_dart": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 1168,
+        "lastUpdated": "2026-12-07T22:23:51.737399Z"
+      },
+      "github": {
+        "slug": "long1eu/firebase_dart_sdk",
+        "starCount": 82,
+        "forkCount": 20
+      }
+    },
+    "firebase_remote_config_dart_platform": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 1337,
+        "lastUpdated": "2026-12-07T22:26:40.614247Z"
+      },
+      "github": {
+        "slug": "long1eu/firebase_dart_sdk",
+        "starCount": 82,
+        "forkCount": 20
       }
     },
     "firebase_remote_config_ffi": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 159,
-        "lastUpdated": "2026-09-07T18:18:09.729791Z"
+        "downloadCount30Days": 168,
+        "lastUpdated": "2026-12-26T01:56:28.832573Z"
       },
       "github": {
         "slug": "jwinarske/firebase_ffi",
         "starCount": 5,
-        "forkCount": 3
+        "forkCount": 2
       }
     },
     "firebase_remote_config_hybrid": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 54,
         "lastUpdated": "2020-01-24T16:53:40.515913Z"
       },
       "github": {
@@ -349633,7 +349659,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 52,
         "lastUpdated": "2020-01-24T16:35:26.370285Z"
       },
       "github": {
@@ -349646,7 +349672,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 58,
         "lastUpdated": "2020-01-24T16:41:17.063033Z"
       },
       "github": {
@@ -349659,46 +349685,46 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 150,
-        "downloadCount30Days": 1371518,
-        "lastUpdated": "2026-10-23T08:46:05.423504Z"
+        "downloadCount30Days": 1526251,
+        "lastUpdated": "2026-11-16T14:20:49.705620Z"
       },
       "github": {
         "slug": "firebase/flutterfire",
-        "starCount": 9265,
-        "forkCount": 4126
+        "starCount": 9287,
+        "forkCount": 4137
       }
     },
     "firebase_remote_config_tvos": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 104,
-        "lastUpdated": "2026-08-18T22:34:08.545445Z"
+        "grantedPoints": 130,
+        "downloadCount30Days": 90,
+        "lastUpdated": "2026-11-09T21:50:40.054384Z"
       },
       "github": {
         "slug": "fluttertv/plugins",
-        "starCount": 0,
-        "forkCount": 4
+        "starCount": 1,
+        "forkCount": 3
       }
     },
     "firebase_remote_config_web": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 1368199,
-        "lastUpdated": "2026-10-23T08:46:14.231698Z"
+        "downloadCount30Days": 1525306,
+        "lastUpdated": "2026-11-16T14:20:59.735221Z"
       },
       "github": {
         "slug": "firebase/flutterfire",
-        "starCount": 9265,
-        "forkCount": 4126
+        "starCount": 9287,
+        "forkCount": 4137
       }
     },
     "firebase_remote_helper": {
       "pub": {
         "likeCount": 3,
-        "grantedPoints": 160,
-        "downloadCount30Days": 52,
+        "grantedPoints": 150,
+        "downloadCount30Days": 247,
         "lastUpdated": "2025-09-02T03:47:44.263815Z"
       },
       "github": {
@@ -349710,9 +349736,9 @@
     "firebase_remote_update": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 140,
-        "downloadCount30Days": 175,
-        "lastUpdated": "2026-10-14T18:11:52.095919Z"
+        "grantedPoints": 130,
+        "downloadCount30Days": 627,
+        "lastUpdated": "2026-12-03T14:04:46.789018Z"
       },
       "github": {
         "slug": "rachadaccoumeh/firebase_remote_update",
@@ -349724,7 +349750,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 15,
-        "downloadCount30Days": 149,
+        "downloadCount30Days": 1155,
         "lastUpdated": "2020-05-06T12:19:40.401379Z"
       }
     },
@@ -349732,7 +349758,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 15,
-        "downloadCount30Days": 38,
+        "downloadCount30Days": 194,
         "lastUpdated": "2016-06-24T06:38:06.489Z"
       },
       "github": {
@@ -349745,7 +349771,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 40,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 104,
         "lastUpdated": "2020-10-13T08:42:41.160183Z"
       },
       "github": {
@@ -349756,9 +349782,9 @@
     },
     "firebase_rules": {
       "pub": {
-        "likeCount": 21,
+        "likeCount": 22,
         "grantedPoints": 160,
-        "downloadCount30Days": 78,
+        "downloadCount30Days": 248,
         "lastUpdated": "2025-01-09T16:34:25.333495Z"
       },
       "github": {
@@ -349771,7 +349797,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 54,
+        "downloadCount30Days": 163,
         "lastUpdated": "2026-07-28T19:44:08.074206Z"
       },
       "github": {
@@ -349784,8 +349810,8 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 89,
-        "lastUpdated": "2026-07-28T19:33:12.313404Z"
+        "downloadCount30Days": 310,
+        "lastUpdated": "2026-11-18T18:48:31.144506Z"
       },
       "github": {
         "slug": "IO-Design-Team/firebase_rules",
@@ -349797,7 +349823,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 66,
+        "downloadCount30Days": 292,
         "lastUpdated": "2026-07-28T19:33:17.776785Z"
       },
       "github": {
@@ -349810,7 +349836,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 130,
-        "downloadCount30Days": 3,
+        "downloadCount30Days": 27,
         "lastUpdated": "2022-12-10T06:54:15.194381Z"
       },
       "github": {
@@ -349823,7 +349849,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 63,
+        "downloadCount30Days": 310,
         "lastUpdated": "2023-06-05T12:35:36.881790Z"
       }
     },
@@ -349831,7 +349857,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 140,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 92,
         "lastUpdated": "2024-07-28T10:33:06.738011Z"
       },
       "github": {
@@ -349844,7 +349870,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 110,
-        "downloadCount30Days": 33,
+        "downloadCount30Days": 93,
         "lastUpdated": "2024-02-13T11:28:05.850476Z"
       },
       "github": {
@@ -349855,35 +349881,61 @@
     },
     "firebase_storage": {
       "pub": {
-        "likeCount": 1765,
+        "likeCount": 1767,
         "grantedPoints": 140,
-        "downloadCount30Days": 869497,
-        "lastUpdated": "2026-10-23T08:45:56.795379Z"
+        "downloadCount30Days": 1116872,
+        "lastUpdated": "2026-12-14T15:07:22.340934Z"
       },
       "github": {
         "slug": "firebase/flutterfire",
-        "starCount": 9265,
-        "forkCount": 4126
+        "starCount": 9287,
+        "forkCount": 4137
+      }
+    },
+    "firebase_storage_dart": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 1734,
+        "lastUpdated": "2026-12-25T15:28:44.165358Z"
+      },
+      "github": {
+        "slug": "long1eu/firebase_dart_sdk",
+        "starCount": 82,
+        "forkCount": 20
+      }
+    },
+    "firebase_storage_dart_platform": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 1810,
+        "lastUpdated": "2026-12-22T06:11:40.048814Z"
+      },
+      "github": {
+        "slug": "long1eu/firebase_dart_sdk",
+        "starCount": 82,
+        "forkCount": 20
       }
     },
     "firebase_storage_ffi": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 161,
-        "lastUpdated": "2026-09-07T18:18:03.378875Z"
+        "downloadCount30Days": 173,
+        "lastUpdated": "2026-12-26T01:56:31.054787Z"
       },
       "github": {
         "slug": "jwinarske/firebase_ffi",
         "starCount": 5,
-        "forkCount": 3
+        "forkCount": 2
       }
     },
     "firebase_storage_hooks": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 110,
-        "downloadCount30Days": 3,
+        "downloadCount30Days": 60,
         "lastUpdated": "2021-10-20T18:49:48.089061Z"
       }
     },
@@ -349891,7 +349943,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 40,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 205,
         "lastUpdated": "2019-05-31T05:31:52.570428Z"
       },
       "github": {
@@ -349904,33 +349956,33 @@
       "pub": {
         "likeCount": 41,
         "grantedPoints": 140,
-        "downloadCount30Days": 29007,
-        "lastUpdated": "2026-06-05T10:19:10.236480Z"
+        "downloadCount30Days": 25543,
+        "lastUpdated": "2026-11-06T01:46:04.427144Z"
       },
       "github": {
         "slug": "atn832/firebase_storage_mocks",
         "starCount": 10,
-        "forkCount": 27
+        "forkCount": 26
       }
     },
     "firebase_storage_platform_interface": {
       "pub": {
         "likeCount": 3,
         "grantedPoints": 150,
-        "downloadCount30Days": 850565,
-        "lastUpdated": "2026-10-23T08:45:36.295751Z"
+        "downloadCount30Days": 1098582,
+        "lastUpdated": "2026-12-14T15:07:13.672702Z"
       },
       "github": {
         "slug": "firebase/flutterfire",
-        "starCount": 9265,
-        "forkCount": 4126
+        "starCount": 9287,
+        "forkCount": 4137
       }
     },
     "firebase_storage_repository": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 120,
-        "downloadCount30Days": 43,
+        "grantedPoints": 110,
+        "downloadCount30Days": 117,
         "lastUpdated": "2022-03-20T17:11:37.227488Z"
       },
       "github": {
@@ -349942,34 +349994,34 @@
     "firebase_storage_tvos": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 32,
-        "lastUpdated": "2026-07-03T16:50:45.988632Z"
+        "grantedPoints": 130,
+        "downloadCount30Days": 89,
+        "lastUpdated": "2026-11-09T21:50:44.285042Z"
       },
       "github": {
         "slug": "fluttertv/plugins",
-        "starCount": 0,
-        "forkCount": 4
+        "starCount": 1,
+        "forkCount": 3
       }
     },
     "firebase_storage_upload_bloc": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 150,
-        "downloadCount30Days": 1017,
-        "lastUpdated": "2026-05-13T11:41:14.215089Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 683,
+        "lastUpdated": "2026-12-29T05:24:42.610294Z"
       }
     },
     "firebase_storage_watchos": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 485,
+        "downloadCount30Days": 121,
         "lastUpdated": "2026-10-24T15:14:03.526293Z"
       },
       "github": {
         "slug": "flutterwatch/plugins",
-        "starCount": 0,
+        "starCount": 1,
         "forkCount": 1
       }
     },
@@ -349977,20 +350029,20 @@
       "pub": {
         "likeCount": 31,
         "grantedPoints": 120,
-        "downloadCount30Days": 848576,
-        "lastUpdated": "2026-10-23T08:45:46.865296Z"
+        "downloadCount30Days": 1086033,
+        "lastUpdated": "2026-11-16T14:20:33.325878Z"
       },
       "github": {
         "slug": "firebase/flutterfire",
-        "starCount": 9265,
-        "forkCount": 4126
+        "starCount": 9287,
+        "forkCount": 4137
       }
     },
     "firebase_storage_wrapper": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 115,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 132,
         "lastUpdated": "2023-01-14T08:04:32.521733Z"
       }
     },
@@ -349998,7 +350050,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 15,
-        "downloadCount30Days": 1,
+        "downloadCount30Days": 8,
         "lastUpdated": "2019-11-27T08:42:31.603671Z"
       }
     },
@@ -350006,8 +350058,8 @@
       "pub": {
         "likeCount": 9,
         "grantedPoints": 160,
-        "downloadCount30Days": 2177,
-        "lastUpdated": "2026-09-25T12:56:49.838382Z"
+        "downloadCount30Days": 3656,
+        "lastUpdated": "2026-11-15T23:40:25.144624Z"
       },
       "github": {
         "slug": "nohli/firebase_testlab_detector",
@@ -350019,15 +350071,15 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 30,
-        "downloadCount30Days": 33,
+        "downloadCount30Days": 103,
         "lastUpdated": "2021-02-16T08:51:43.088238Z"
       }
     },
     "firebase_transport": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 43,
+        "grantedPoints": 140,
+        "downloadCount30Days": 203,
         "lastUpdated": "2026-04-11T14:26:19.049938Z"
       },
       "github": {
@@ -350040,7 +350092,7 @@
       "pub": {
         "likeCount": 18,
         "grantedPoints": 35,
-        "downloadCount30Days": 110,
+        "downloadCount30Days": 253,
         "lastUpdated": "2019-10-24T09:47:17.282223Z"
       },
       "github": {
@@ -350052,9 +350104,9 @@
     "firebase_ui_auth": {
       "pub": {
         "likeCount": 470,
-        "grantedPoints": 150,
-        "downloadCount30Days": 53647,
-        "lastUpdated": "2026-09-15T15:40:21.103483Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 53430,
+        "lastUpdated": "2026-11-16T15:39:57.808631Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350065,9 +350117,9 @@
     "firebase_ui_database": {
       "pub": {
         "likeCount": 31,
-        "grantedPoints": 160,
-        "downloadCount30Days": 321,
-        "lastUpdated": "2026-07-15T14:38:41.650423Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 1543,
+        "lastUpdated": "2026-11-16T15:40:08.189358Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350078,9 +350130,9 @@
     "firebase_ui_firestore": {
       "pub": {
         "likeCount": 187,
-        "grantedPoints": 160,
-        "downloadCount30Days": 8935,
-        "lastUpdated": "2026-07-15T14:38:59.689425Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 16090,
+        "lastUpdated": "2026-11-16T15:40:11.576153Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350092,7 +350144,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 120,
-        "downloadCount30Days": 35,
+        "downloadCount30Days": 106,
         "lastUpdated": "2024-10-01T02:23:25.442146Z"
       },
       "github": {
@@ -350105,21 +350157,21 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 68,
         "lastUpdated": "2019-04-16T10:07:20.753051Z"
       },
       "github": {
         "slug": "fidelisa/flutter_plugins",
-        "starCount": 35,
-        "forkCount": 55
+        "starCount": 34,
+        "forkCount": 54
       }
     },
     "firebase_ui_localizations": {
       "pub": {
         "likeCount": 18,
-        "grantedPoints": 160,
-        "downloadCount30Days": 59445,
-        "lastUpdated": "2026-07-15T14:38:04.906595Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 63985,
+        "lastUpdated": "2026-11-16T15:39:48.098377Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350130,9 +350182,9 @@
     "firebase_ui_oauth": {
       "pub": {
         "likeCount": 9,
-        "grantedPoints": 150,
-        "downloadCount30Days": 53584,
-        "lastUpdated": "2026-09-15T15:40:16.681238Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 52509,
+        "lastUpdated": "2026-11-16T15:39:53.426242Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350144,8 +350196,8 @@
       "pub": {
         "likeCount": 10,
         "grantedPoints": 140,
-        "downloadCount30Days": 10836,
-        "lastUpdated": "2026-09-15T15:40:33.588554Z"
+        "downloadCount30Days": 8040,
+        "lastUpdated": "2026-11-16T15:40:18.911144Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350156,9 +350208,9 @@
     "firebase_ui_oauth_facebook": {
       "pub": {
         "likeCount": 5,
-        "grantedPoints": 140,
-        "downloadCount30Days": 2022,
-        "lastUpdated": "2026-09-15T15:40:24.928135Z"
+        "grantedPoints": 130,
+        "downloadCount30Days": 3161,
+        "lastUpdated": "2026-11-16T15:40:15.088921Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350169,9 +350221,9 @@
     "firebase_ui_oauth_google": {
       "pub": {
         "likeCount": 39,
-        "grantedPoints": 130,
-        "downloadCount30Days": 21317,
-        "lastUpdated": "2026-09-15T15:40:45.232658Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 13136,
+        "lastUpdated": "2026-11-16T15:40:22.361363Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350183,8 +350235,8 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 65,
-        "lastUpdated": "2025-09-09T02:30:36.379305Z"
+        "downloadCount30Days": 220,
+        "lastUpdated": "2026-11-17T14:53:41.132402Z"
       },
       "github": {
         "slug": "IO-Design-Team/firebase_ui_oauth_oidc",
@@ -350196,8 +350248,8 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 140,
-        "downloadCount30Days": 536,
-        "lastUpdated": "2026-09-15T15:40:28.781552Z"
+        "downloadCount30Days": 1071,
+        "lastUpdated": "2026-11-16T15:40:01.261805Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350208,8 +350260,8 @@
     "firebase_ui_shared": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 150,
-        "downloadCount30Days": 58253,
+        "grantedPoints": 140,
+        "downloadCount30Days": 61934,
         "lastUpdated": "2026-07-15T14:38:10.401424Z"
       },
       "github": {
@@ -350221,9 +350273,9 @@
     "firebase_ui_storage": {
       "pub": {
         "likeCount": 24,
-        "grantedPoints": 150,
-        "downloadCount30Days": 417,
-        "lastUpdated": "2026-07-15T14:38:16.451771Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 925,
+        "lastUpdated": "2026-11-16T15:40:05.001824Z"
       },
       "github": {
         "slug": "firebase/FirebaseUI-Flutter",
@@ -350234,8 +350286,8 @@
     "firebase_update": {
       "pub": {
         "likeCount": 17,
-        "grantedPoints": 160,
-        "downloadCount30Days": 104,
+        "grantedPoints": 150,
+        "downloadCount30Days": 287,
         "lastUpdated": "2026-10-22T12:56:20.533972Z"
       },
       "github": {
@@ -350248,7 +350300,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 94,
         "lastUpdated": "2024-04-14T22:43:01.204876Z"
       },
       "github": {
@@ -350260,8 +350312,8 @@
     "firebase_uploader_plus": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 150,
-        "downloadCount30Days": 36,
+        "grantedPoints": 140,
+        "downloadCount30Days": 105,
         "lastUpdated": "2026-05-05T07:06:47.744270Z"
       },
       "github": {
@@ -350274,7 +350326,7 @@
       "pub": {
         "likeCount": 20,
         "grantedPoints": 40,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 192,
         "lastUpdated": "2020-09-07T20:03:19.975102Z"
       },
       "github": {
@@ -350287,12 +350339,12 @@
       "pub": {
         "likeCount": 12,
         "grantedPoints": 115,
-        "downloadCount30Days": 33,
+        "downloadCount30Days": 98,
         "lastUpdated": "2023-12-02T17:04:36.120953Z"
       },
       "github": {
         "slug": "Tomjerry12345/firebase_utilitas",
-        "starCount": 3,
+        "starCount": 1,
         "forkCount": 0
       }
     },
@@ -350300,7 +350352,7 @@
       "pub": {
         "likeCount": 7,
         "grantedPoints": 125,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 87,
         "lastUpdated": "2023-04-13T06:27:04.541124Z"
       },
       "github": {
@@ -350313,15 +350365,15 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 20,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 356,
         "lastUpdated": "2020-12-30T14:22:05.577864Z"
       }
     },
     "firebase_verify_id_tokens": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 150,
-        "downloadCount30Days": 45,
+        "grantedPoints": 140,
+        "downloadCount30Days": 54,
         "lastUpdated": "2023-12-26T13:20:10.845222Z"
       },
       "github": {
@@ -350334,7 +350386,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 141,
         "lastUpdated": "2023-11-11T11:35:22.728001Z"
       },
       "github": {
@@ -350346,9 +350398,9 @@
     "firebase_verify_token_dart": {
       "pub": {
         "likeCount": 4,
-        "grantedPoints": 160,
-        "downloadCount30Days": 479,
-        "lastUpdated": "2026-10-02T07:54:42.830302Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 609,
+        "lastUpdated": "2026-12-26T10:57:46.669116Z"
       },
       "github": {
         "slug": "enzo-desimone/firebase_verify_token_dart",
@@ -350360,7 +350412,7 @@
       "pub": {
         "likeCount": 124,
         "grantedPoints": 120,
-        "downloadCount30Days": 21234,
+        "downloadCount30Days": 3088,
         "lastUpdated": "2025-09-01T15:21:14.581143Z"
       }
     },
@@ -350368,7 +350420,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 35,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 148,
         "lastUpdated": "2024-10-07T10:53:05.203663Z"
       },
       "github": {
@@ -350381,7 +350433,7 @@
       "pub": {
         "likeCount": 9,
         "grantedPoints": 40,
-        "downloadCount30Days": 40,
+        "downloadCount30Days": 108,
         "lastUpdated": "2019-04-19T00:22:34.096820Z"
       },
       "github": {
@@ -350390,11 +350442,24 @@
         "forkCount": 3
       }
     },
+    "firebase_whatsapp_otp": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 120,
+        "downloadCount30Days": 55,
+        "lastUpdated": "2026-11-05T06:50:18.549527Z"
+      },
+      "github": {
+        "slug": "globalotpservice9-sketch/laravel-whatsapp-otp",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
     "firebase_windows": {
       "pub": {
         "likeCount": 8,
         "grantedPoints": 130,
-        "downloadCount30Days": 48,
+        "downloadCount30Days": 176,
         "lastUpdated": "2023-09-15T13:05:58.503553Z"
       },
       "github": {
@@ -350407,7 +350472,7 @@
       "pub": {
         "likeCount": 21,
         "grantedPoints": 160,
-        "downloadCount30Days": 21467,
+        "downloadCount30Days": 16989,
         "lastUpdated": "2023-08-28T10:38:46.733215Z"
       },
       "github": {
@@ -350420,15 +350485,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 125,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 86,
         "lastUpdated": "2022-07-04T09:32:48.054918Z"
       }
     },
     "firebench": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 269,
+        "grantedPoints": 150,
+        "downloadCount30Days": 150,
         "lastUpdated": "2026-06-13T13:06:34.573503Z"
       },
       "github": {
@@ -350437,11 +350502,24 @@
         "forkCount": 0
       }
     },
+    "firebird_dart": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 98,
+        "lastUpdated": "2026-11-26T00:21:33.097479Z"
+      },
+      "github": {
+        "slug": "insinfo/firebird_dart",
+        "starCount": 1,
+        "forkCount": 0
+      }
+    },
     "fireblocks_flutter_ncw_sdk": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 105,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 70,
         "lastUpdated": "2024-06-20T13:41:23.595658Z"
       }
     },
@@ -350449,7 +350527,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 62,
+        "downloadCount30Days": 247,
         "lastUpdated": "2024-06-26T20:16:26.238579Z"
       },
       "github": {
@@ -350462,7 +350540,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 73,
+        "downloadCount30Days": 89,
         "lastUpdated": "2024-06-16T03:44:31.304127Z"
       },
       "github": {
@@ -350471,11 +350549,24 @@
         "forkCount": 0
       }
     },
+    "firebridge_flutter": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 150,
+        "downloadCount30Days": 85,
+        "lastUpdated": "2026-11-14T09:29:04.590086Z"
+      },
+      "github": {
+        "slug": "tharanitharan305/firebridge",
+        "starCount": 1,
+        "forkCount": 0
+      }
+    },
     "firechat": {
       "pub": {
         "likeCount": 3,
         "grantedPoints": 40,
-        "downloadCount30Days": 35,
+        "downloadCount30Days": 70,
         "lastUpdated": "2021-03-14T10:46:55.099559Z"
       },
       "github": {
@@ -350488,15 +350579,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 48,
         "lastUpdated": "2025-10-15T16:10:07.828983Z"
       }
     },
     "firecraft": {
       "pub": {
         "likeCount": 4,
-        "grantedPoints": 150,
-        "downloadCount30Days": 39,
+        "grantedPoints": 140,
+        "downloadCount30Days": 127,
         "lastUpdated": "2026-05-26T10:47:42.046057Z"
       },
       "github": {
@@ -350509,7 +350600,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 25,
-        "downloadCount30Days": 1,
+        "downloadCount30Days": 64,
         "lastUpdated": "2019-11-11T00:38:12.972186Z"
       },
       "github": {
@@ -350522,33 +350613,33 @@
       "pub": {
         "likeCount": 319,
         "grantedPoints": 140,
-        "downloadCount30Days": 4692,
+        "downloadCount30Days": 2495,
         "lastUpdated": "2024-03-15T16:44:47.999169Z"
       },
       "github": {
         "slug": "cachapa/firedart",
-        "starCount": 175,
-        "forkCount": 66
+        "starCount": 174,
+        "forkCount": 67
       }
     },
     "firedart_2": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 299,
+        "downloadCount30Days": 775,
         "lastUpdated": "2023-05-27T12:47:48.697150Z"
       },
       "github": {
         "slug": "cachapa/firedart",
-        "starCount": 175,
-        "forkCount": 66
+        "starCount": 174,
+        "forkCount": 67
       }
     },
     "firedart_repository": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 106,
         "lastUpdated": "2022-04-11T19:45:02.850965Z"
       },
       "github": {
@@ -350561,7 +350652,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 110,
-        "downloadCount30Days": 24,
+        "downloadCount30Days": 39,
         "lastUpdated": "2022-02-03T02:44:28.753083Z"
       },
       "github": {
@@ -350573,8 +350664,8 @@
     "firedoctor": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 160,
-        "downloadCount30Days": 32,
+        "grantedPoints": 150,
+        "downloadCount30Days": 105,
         "lastUpdated": "2026-06-12T09:40:47.199757Z"
       },
       "github": {
@@ -350587,15 +350678,28 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 100,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 50,
         "lastUpdated": "2024-08-16T20:37:28.115505Z"
+      }
+    },
+    "fireemu_testing": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 130,
+        "downloadCount30Days": 618,
+        "lastUpdated": "2026-12-26T09:48:53.861067Z"
+      },
+      "github": {
+        "slug": "fireemu/fireemu",
+        "starCount": 12,
+        "forkCount": 0
       }
     },
     "firefast": {
       "pub": {
         "likeCount": 2,
         "grantedPoints": 130,
-        "downloadCount30Days": 71,
+        "downloadCount30Days": 375,
         "lastUpdated": "2025-05-27T23:54:10.447806Z"
       },
       "github": {
@@ -350608,7 +350712,7 @@
       "pub": {
         "likeCount": 6,
         "grantedPoints": 120,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 258,
         "lastUpdated": "2022-12-29T06:48:57.731177Z"
       },
       "github": {
@@ -350621,7 +350725,7 @@
       "pub": {
         "likeCount": 14,
         "grantedPoints": 50,
-        "downloadCount30Days": 385,
+        "downloadCount30Days": 3175,
         "lastUpdated": "2023-04-13T05:33:59.788788Z"
       },
       "github": {
@@ -350634,7 +350738,7 @@
       "pub": {
         "likeCount": 157,
         "grantedPoints": 35,
-        "downloadCount30Days": 279,
+        "downloadCount30Days": 1452,
         "lastUpdated": "2024-07-08T08:00:52.133230Z"
       },
       "github": {
@@ -350647,7 +350751,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 30,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 77,
         "lastUpdated": "2020-12-15T15:57:57.605475Z"
       },
       "github": {
@@ -350660,7 +350764,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 120,
-        "downloadCount30Days": 55,
+        "downloadCount30Days": 197,
         "lastUpdated": "2021-05-29T05:21:28.123305Z"
       },
       "github": {
@@ -350673,7 +350777,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 98,
         "lastUpdated": "2026-06-17T07:58:50.545321Z"
       },
       "github": {
@@ -350685,8 +350789,8 @@
     "firefuel": {
       "pub": {
         "likeCount": 17,
-        "grantedPoints": 155,
-        "downloadCount30Days": 499,
+        "grantedPoints": 145,
+        "downloadCount30Days": 413,
         "lastUpdated": "2026-09-24T21:39:28.935831Z"
       },
       "github": {
@@ -350699,7 +350803,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 468,
+        "downloadCount30Days": 204,
         "lastUpdated": "2026-09-24T21:39:19.462159Z"
       },
       "github": {
@@ -350712,7 +350816,7 @@
       "pub": {
         "likeCount": 13,
         "grantedPoints": 40,
-        "downloadCount30Days": 40,
+        "downloadCount30Days": 96,
         "lastUpdated": "2021-08-03T20:14:24.924671Z"
       },
       "github": {
@@ -350725,20 +350829,20 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 130,
-        "downloadCount30Days": 539,
+        "downloadCount30Days": 1028,
         "lastUpdated": "2026-02-02T14:21:18.959001Z"
       },
       "github": {
         "slug": "dart-lang/ecosystem",
-        "starCount": 75,
-        "forkCount": 19
+        "starCount": 76,
+        "forkCount": 21
       }
     },
     "firehose_cli": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 45,
+        "grantedPoints": 130,
+        "downloadCount30Days": 119,
         "lastUpdated": "2025-11-16T17:07:32.543737Z"
       },
       "github": {
@@ -350751,7 +350855,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 125,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 190,
         "lastUpdated": "2021-05-13T07:27:00.644785Z"
       },
       "github": {
@@ -350764,7 +350868,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 81,
         "lastUpdated": "2025-02-25T11:37:30.255849Z"
       }
     },
@@ -350772,7 +350876,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 52,
         "lastUpdated": "2025-06-20T20:55:48.744991Z"
       },
       "github": {
@@ -350784,8 +350888,8 @@
     "firemelon": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 140,
-        "downloadCount30Days": 26,
+        "grantedPoints": 130,
+        "downloadCount30Days": 59,
         "lastUpdated": "2022-09-01T17:58:35.801636Z"
       },
       "github": {
@@ -350794,11 +350898,37 @@
         "forkCount": 0
       }
     },
+    "firemq": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 150,
+        "downloadCount30Days": 52,
+        "lastUpdated": "2026-11-10T22:30:56.140486Z"
+      },
+      "github": {
+        "slug": "FireMQ/firemq",
+        "starCount": 1,
+        "forkCount": 0
+      }
+    },
+    "fireota": {
+      "pub": {
+        "likeCount": 2,
+        "grantedPoints": 160,
+        "downloadCount30Days": 599,
+        "lastUpdated": "2026-12-22T09:11:56.722604Z"
+      },
+      "github": {
+        "slug": "Sujay-Dynamisch/FireOTA",
+        "starCount": 1,
+        "forkCount": 0
+      }
+    },
     "fireproof": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 110,
-        "downloadCount30Days": 6,
+        "downloadCount30Days": 79,
         "lastUpdated": "2021-07-12T14:59:24.636922Z"
       }
     },
@@ -350806,7 +350936,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 3,
+        "downloadCount30Days": 44,
         "lastUpdated": "2021-04-22T18:46:12.210358Z"
       },
       "github": {
@@ -350819,7 +350949,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 110,
-        "downloadCount30Days": 33,
+        "downloadCount30Days": 116,
         "lastUpdated": "2022-11-24T22:47:22.000399Z"
       },
       "github": {
@@ -350831,8 +350961,8 @@
     "fireredvad": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 34,
+        "grantedPoints": 150,
+        "downloadCount30Days": 274,
         "lastUpdated": "2026-03-09T18:28:37.850851Z"
       },
       "github": {
@@ -350845,7 +350975,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 92,
         "lastUpdated": "2025-04-04T03:40:09.035890Z"
       }
     },
@@ -350853,7 +350983,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 130,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 127,
         "lastUpdated": "2024-06-14T14:36:27.245001Z"
       },
       "github": {
@@ -350866,7 +350996,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 45,
-        "downloadCount30Days": 35,
+        "downloadCount30Days": 173,
         "lastUpdated": "2024-03-12T05:55:36.572909Z"
       },
       "github": {
@@ -350878,16 +351008,29 @@
     "fireside_flutter": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 250,
+        "grantedPoints": 140,
+        "downloadCount30Days": 75,
         "lastUpdated": "2026-09-17T14:23:28.457358Z"
+      }
+    },
+    "firespec": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 74,
+        "lastUpdated": "2026-12-17T06:36:56.601729Z"
+      },
+      "github": {
+        "slug": "mizou-co-jp/firespec",
+        "starCount": 0,
+        "forkCount": 0
       }
     },
     "firespeed": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 59,
+        "downloadCount30Days": 226,
         "lastUpdated": "2023-04-16T16:44:57.796695Z"
       },
       "github": {
@@ -350900,7 +351043,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 37,
+        "downloadCount30Days": 169,
         "lastUpdated": "2026-07-07T08:23:16.568851Z"
       },
       "github": {
@@ -350912,8 +351055,8 @@
     "firestack_cli": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 28,
+        "grantedPoints": 130,
+        "downloadCount30Days": 46,
         "lastUpdated": "2026-07-07T08:21:30.750248Z"
       },
       "github": {
@@ -350925,8 +351068,8 @@
     "firestore_access_policy": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 160,
-        "downloadCount30Days": 31,
+        "grantedPoints": 150,
+        "downloadCount30Days": 110,
         "lastUpdated": "2026-05-16T23:13:36.300098Z"
       },
       "github": {
@@ -350939,7 +351082,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 40,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 73,
         "lastUpdated": "2019-10-08T09:08:20.616131Z"
       },
       "github": {
@@ -350952,7 +351095,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 30,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 83,
         "lastUpdated": "2020-08-28T17:27:13.569512Z"
       }
     },
@@ -350960,12 +351103,12 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 15,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 47,
         "lastUpdated": "2019-05-21T02:15:09.182509Z"
       },
       "github": {
         "slug": "AppleEducate/plugins",
-        "starCount": 491,
+        "starCount": 490,
         "forkCount": 84
       }
     },
@@ -350973,7 +351116,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 150,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 54,
         "lastUpdated": "2023-09-14T07:29:24.955905Z"
       },
       "github": {
@@ -350986,7 +351129,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 60,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 42,
         "lastUpdated": "2024-07-01T10:13:40.012844Z"
       },
       "github": {
@@ -350999,7 +351142,7 @@
       "pub": {
         "likeCount": 7,
         "grantedPoints": 130,
-        "downloadCount30Days": 63,
+        "downloadCount30Days": 205,
         "lastUpdated": "2023-10-01T11:47:47.787320Z"
       },
       "github": {
@@ -351012,7 +351155,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 130,
-        "downloadCount30Days": 146,
+        "downloadCount30Days": 212,
         "lastUpdated": "2026-09-03T19:06:37.074571Z"
       },
       "github": {
@@ -351024,9 +351167,9 @@
     "firestore_cache": {
       "pub": {
         "likeCount": 107,
-        "grantedPoints": 160,
-        "downloadCount30Days": 3313,
-        "lastUpdated": "2026-10-25T02:42:52.935754Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 2012,
+        "lastUpdated": "2026-11-01T03:45:42.623102Z"
       },
       "github": {
         "slug": "zeshuaro/firestore_cache",
@@ -351037,8 +351180,8 @@
     "firestore_chat": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 160,
-        "downloadCount30Days": 229,
+        "grantedPoints": 140,
+        "downloadCount30Days": 567,
         "lastUpdated": "2026-07-25T01:28:36.292919Z"
       },
       "github": {
@@ -351051,7 +351194,7 @@
       "pub": {
         "likeCount": 11,
         "grantedPoints": 120,
-        "downloadCount30Days": 49,
+        "downloadCount30Days": 152,
         "lastUpdated": "2021-05-19T19:09:42.183654Z"
       },
       "github": {
@@ -351064,7 +351207,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 160,
-        "downloadCount30Days": 61,
+        "downloadCount30Days": 219,
         "lastUpdated": "2023-12-19T05:36:37.804260Z"
       },
       "github": {
@@ -351077,15 +351220,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 83,
         "lastUpdated": "2023-12-15T04:55:10.539566Z"
       }
     },
     "firestore_converter_generator": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 150,
-        "downloadCount30Days": 38,
+        "grantedPoints": 140,
+        "downloadCount30Days": 133,
         "lastUpdated": "2024-05-08T08:35:43.349050Z"
       },
       "github": {
@@ -351097,9 +351240,9 @@
     "firestore_db_impl": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 402,
-        "lastUpdated": "2026-09-30T16:42:31.295991Z"
+        "grantedPoints": 130,
+        "downloadCount30Days": 237,
+        "lastUpdated": "2026-12-26T13:45:04.921306Z"
       },
       "github": {
         "slug": "GenieCoderSrc/firestore_db_impl",
@@ -351111,7 +351254,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 40,
-        "downloadCount30Days": 33,
+        "downloadCount30Days": 101,
         "lastUpdated": "2020-04-23T21:25:31.161370Z"
       },
       "github": {
@@ -351123,9 +351266,9 @@
     "firestore_entity_gen": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 120,
-        "downloadCount30Days": 4,
-        "lastUpdated": "2025-08-26T00:00:05.953713Z"
+        "grantedPoints": 160,
+        "downloadCount30Days": 267,
+        "lastUpdated": "2026-12-18T05:00:27.107356Z"
       },
       "github": {
         "slug": "mizou-co-jp/firestore_entity_gen",
@@ -351137,7 +351280,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 60,
-        "downloadCount30Days": 38,
+        "downloadCount30Days": 81,
         "lastUpdated": "2023-04-22T06:19:20.519781Z"
       },
       "github": {
@@ -351150,7 +351293,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 130,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 153,
         "lastUpdated": "2024-06-24T03:09:25.770648Z"
       },
       "github": {
@@ -351163,7 +351306,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 99,
         "lastUpdated": "2022-02-22T15:29:29.114524Z"
       },
       "github": {
@@ -351176,20 +351319,20 @@
       "pub": {
         "likeCount": 38,
         "grantedPoints": 120,
-        "downloadCount30Days": 96,
+        "downloadCount30Days": 330,
         "lastUpdated": "2021-03-13T22:46:56.646315Z"
       },
       "github": {
         "slug": "fluttercommunity/firestore_helpers",
         "starCount": 49,
-        "forkCount": 20
+        "forkCount": 19
       }
     },
     "firestore_https_flutter": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 40,
+        "downloadCount30Days": 96,
         "lastUpdated": "2026-01-06T21:05:26.058711Z"
       },
       "github": {
@@ -351202,7 +351345,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 160,
-        "downloadCount30Days": 46,
+        "downloadCount30Days": 156,
         "lastUpdated": "2026-05-09T11:22:07.168504Z"
       },
       "github": {
@@ -351215,7 +351358,7 @@
       "pub": {
         "likeCount": 7,
         "grantedPoints": 30,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 71,
         "lastUpdated": "2020-07-31T11:49:53.099367Z"
       },
       "github": {
@@ -351228,7 +351371,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 50,
         "lastUpdated": "2017-10-17T03:35:02.761888Z"
       }
     },
@@ -351236,8 +351379,8 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 150,
-        "downloadCount30Days": 54,
-        "lastUpdated": "2025-08-04T15:26:43.223729Z"
+        "downloadCount30Days": 189,
+        "lastUpdated": "2026-11-04T11:46:33.296408Z"
       },
       "github": {
         "slug": "totalxsoftwaredevelopers/firestore_lazy_loading_totalxsoftware",
@@ -351248,8 +351391,8 @@
     "firestore_lazy_loading_web_totalxsoftware": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 110,
-        "downloadCount30Days": 31,
+        "grantedPoints": 100,
+        "downloadCount30Days": 83,
         "lastUpdated": "2025-03-05T05:23:36.972576Z"
       },
       "github": {
@@ -351262,15 +351405,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 10,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 47,
         "lastUpdated": "2019-10-17T19:04:39.230437Z"
       }
     },
     "firestore_merge": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 130,
-        "downloadCount30Days": 24,
+        "grantedPoints": 120,
+        "downloadCount30Days": 42,
         "lastUpdated": "2024-01-11T21:46:53.029977Z"
       },
       "github": {
@@ -351283,7 +351426,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 20,
-        "downloadCount30Days": 37,
+        "downloadCount30Days": 110,
         "lastUpdated": "2019-06-26T08:46:11.245179Z"
       },
       "github": {
@@ -351296,7 +351439,7 @@
       "pub": {
         "likeCount": 30,
         "grantedPoints": 140,
-        "downloadCount30Days": 128,
+        "downloadCount30Days": 306,
         "lastUpdated": "2024-10-29T10:30:12.559994Z"
       },
       "github": {
@@ -351309,7 +351452,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 150,
-        "downloadCount30Days": 4,
+        "downloadCount30Days": 48,
         "lastUpdated": "2025-01-14T11:50:27.887190Z"
       },
       "github": {
@@ -351321,8 +351464,8 @@
     "firestore_obj": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 125,
-        "downloadCount30Days": 32,
+        "grantedPoints": 115,
+        "downloadCount30Days": 69,
         "lastUpdated": "2023-05-14T22:25:39.602333Z"
       },
       "github": {
@@ -351334,8 +351477,8 @@
     "firestore_odm": {
       "pub": {
         "likeCount": 9,
-        "grantedPoints": 160,
-        "downloadCount30Days": 977,
+        "grantedPoints": 150,
+        "downloadCount30Days": 736,
         "lastUpdated": "2026-10-03T23:06:41.950434Z"
       },
       "github": {
@@ -351348,7 +351491,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 1140,
+        "downloadCount30Days": 670,
         "lastUpdated": "2026-10-03T23:06:31.018876Z"
       },
       "github": {
@@ -351360,8 +351503,8 @@
     "firestore_odm_builder": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 979,
+        "grantedPoints": 150,
+        "downloadCount30Days": 666,
         "lastUpdated": "2026-10-03T23:06:49.746286Z"
       },
       "github": {
@@ -351374,7 +351517,7 @@
       "pub": {
         "likeCount": 13,
         "grantedPoints": 150,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 76,
         "lastUpdated": "2025-01-02T13:35:19.423698Z"
       },
       "github": {
@@ -351387,7 +351530,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 49,
         "lastUpdated": "2022-07-02T23:22:18.879477Z"
       },
       "github": {
@@ -351400,8 +351543,8 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 424,
-        "lastUpdated": "2026-09-26T06:34:28.016575Z"
+        "downloadCount30Days": 100,
+        "lastUpdated": "2026-11-02T08:26:32.546682Z"
       },
       "github": {
         "slug": "nisargratani/firestore_plus",
@@ -351412,8 +351555,8 @@
     "firestore_proto_codec": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 173,
+        "grantedPoints": 140,
+        "downloadCount30Days": 72,
         "lastUpdated": "2026-10-09T06:06:18.400072Z"
       },
       "github": {
@@ -351426,7 +351569,7 @@
       "pub": {
         "likeCount": 16,
         "grantedPoints": 30,
-        "downloadCount30Days": 4,
+        "downloadCount30Days": 26,
         "lastUpdated": "2021-05-21T14:26:21.234632Z"
       },
       "github": {
@@ -351438,21 +351581,21 @@
     "firestore_ref": {
       "pub": {
         "likeCount": 25,
-        "grantedPoints": 150,
-        "downloadCount30Days": 1301,
-        "lastUpdated": "2026-09-09T04:04:14.178086Z"
+        "grantedPoints": 160,
+        "downloadCount30Days": 1493,
+        "lastUpdated": "2026-11-12T05:03:31.305671Z"
       },
       "github": {
         "slug": "mono0926/flutter_firestore_ref",
         "starCount": 72,
-        "forkCount": 12
+        "forkCount": 11
       }
     },
     "firestore_repo": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 20,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 39,
         "lastUpdated": "2020-03-17T16:22:35.516933Z"
       },
       "github": {
@@ -351465,7 +351608,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 110,
-        "downloadCount30Days": 40,
+        "downloadCount30Days": 113,
         "lastUpdated": "2022-03-20T18:22:06.326134Z"
       },
       "github": {
@@ -351478,7 +351621,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 120,
-        "downloadCount30Days": 65,
+        "downloadCount30Days": 288,
         "lastUpdated": "2025-01-10T19:01:03.409906Z"
       }
     },
@@ -351486,7 +351629,7 @@
       "pub": {
         "likeCount": 89,
         "grantedPoints": 140,
-        "downloadCount30Days": 89,
+        "downloadCount30Days": 375,
         "lastUpdated": "2023-06-06T17:28:21.994499Z"
       },
       "github": {
@@ -351499,7 +351642,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 51,
         "lastUpdated": "2023-01-29T10:40:06.687145Z"
       },
       "github": {
@@ -351512,7 +351655,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 20,
-        "downloadCount30Days": 47,
+        "downloadCount30Days": 310,
         "lastUpdated": "2020-09-12T14:45:27.816534Z"
       }
     },
@@ -351520,7 +351663,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 25,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 98,
         "lastUpdated": "2018-12-25T19:47:01.091905Z"
       },
       "github": {
@@ -351533,28 +351676,28 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 42,
         "lastUpdated": "2025-07-28T20:28:13.026789Z"
       }
     },
     "firestore_size": {
       "pub": {
         "likeCount": 7,
-        "grantedPoints": 160,
-        "downloadCount30Days": 144,
+        "grantedPoints": 150,
+        "downloadCount30Days": 237,
         "lastUpdated": "2025-10-27T07:02:10.510298Z"
       },
       "github": {
         "slug": "BirjuVachhani/firestore_size",
         "starCount": 2,
-        "forkCount": 2
+        "forkCount": 3
       }
     },
     "firestore_stdio_flutter": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 75,
         "lastUpdated": "2026-01-06T17:37:06.313045Z"
       },
       "github": {
@@ -351567,7 +351710,7 @@
       "pub": {
         "likeCount": 75,
         "grantedPoints": 140,
-        "downloadCount30Days": 225,
+        "downloadCount30Days": 553,
         "lastUpdated": "2025-08-11T20:11:12.966186Z"
       },
       "github": {
@@ -351580,7 +351723,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 130,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 87,
         "lastUpdated": "2021-10-04T04:20:56.549929Z"
       },
       "github": {
@@ -351593,7 +351736,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 150,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 104,
         "lastUpdated": "2025-02-21T06:56:25.132829Z"
       },
       "github": {
@@ -351606,7 +351749,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 130,
-        "downloadCount30Days": 131,
+        "downloadCount30Days": 513,
         "lastUpdated": "2026-10-19T19:32:59.531736Z"
       },
       "github": {
@@ -351618,8 +351761,8 @@
     "firetell_flutter_sdk": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 160,
-        "downloadCount30Days": 474,
+        "grantedPoints": 150,
+        "downloadCount30Days": 142,
         "lastUpdated": "2026-10-07T11:33:01.087787Z"
       },
       "github": {
@@ -351632,7 +351775,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 115,
-        "downloadCount30Days": 61,
+        "downloadCount30Days": 168,
         "lastUpdated": "2022-06-20T10:54:57.063374Z"
       },
       "github": {
@@ -351645,7 +351788,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 115,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 48,
         "lastUpdated": "2024-05-25T23:42:16.122214Z"
       },
       "github": {
@@ -351657,12 +351800,25 @@
     "firewatch": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 160,
-        "downloadCount30Days": 577,
-        "lastUpdated": "2026-09-23T17:39:09.228214Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 429,
+        "lastUpdated": "2026-11-18T13:45:35.204627Z"
       },
       "github": {
         "slug": "Ratio-et-Ars/firewatch",
+        "starCount": 1,
+        "forkCount": 0
+      }
+    },
+    "fireweave": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 155,
+        "downloadCount30Days": 142,
+        "lastUpdated": "2026-11-18T11:17:02.123211Z"
+      },
+      "github": {
+        "slug": "FireWeave-HQ/fireweave-sdk",
         "starCount": 1,
         "forkCount": 0
       }
@@ -351671,7 +351827,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 10,
-        "downloadCount30Days": 1,
+        "downloadCount30Days": 11,
         "lastUpdated": "2022-04-02T11:20:13.656204Z"
       },
       "github": {
@@ -351684,7 +351840,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 20,
-        "downloadCount30Days": 48,
+        "downloadCount30Days": 129,
         "lastUpdated": "2019-07-07T00:18:35.196549Z"
       },
       "github": {
@@ -351697,7 +351853,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 30,
-        "downloadCount30Days": 148,
+        "downloadCount30Days": 627,
         "lastUpdated": "2021-06-14T10:24:55.476536Z"
       },
       "github": {
@@ -351710,12 +351866,12 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 15,
-        "downloadCount30Days": 52,
+        "downloadCount30Days": 180,
         "lastUpdated": "2015-03-28T15:19:19.016720Z"
       },
       "github": {
         "slug": "nfrancois/firmata",
-        "starCount": 8,
+        "starCount": 9,
         "forkCount": 2
       }
     },
@@ -351723,7 +351879,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 101,
         "lastUpdated": "2022-09-20T09:48:54.354767Z"
       }
     },
@@ -351731,7 +351887,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 60,
         "lastUpdated": "2020-05-31T17:27:10.056488Z"
       },
       "github": {
@@ -351744,7 +351900,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 130,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 46,
         "lastUpdated": "2023-09-18T12:40:15.986337Z"
       },
       "github": {
@@ -351757,7 +351913,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 0,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 46,
         "lastUpdated": "2019-06-18T10:31:27.533355Z"
       }
     },
@@ -351765,7 +351921,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 5,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 81,
         "lastUpdated": "2019-11-21T08:24:10.857420Z"
       }
     },
@@ -351773,7 +351929,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 150,
-        "downloadCount30Days": 343,
+        "downloadCount30Days": 210,
         "lastUpdated": "2024-08-25T21:08:51.323299Z"
       },
       "github": {
@@ -351786,7 +351942,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 24,
+        "downloadCount30Days": 37,
         "lastUpdated": "2019-10-19T13:04:49.792422Z"
       },
       "github": {
@@ -351799,15 +351955,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 43,
         "lastUpdated": "2024-11-28T10:58:38.034337Z"
       }
     },
     "first_last_frame": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 26,
+        "grantedPoints": 140,
+        "downloadCount30Days": 47,
         "lastUpdated": "2026-01-07T08:31:48.020277Z"
       }
     },
@@ -351815,23 +351971,23 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 0,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 45,
         "lastUpdated": "2019-06-18T10:35:40.775738Z"
       }
     },
     "first_module": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 1,
+        "grantedPoints": 120,
+        "downloadCount30Days": 7,
         "lastUpdated": "2023-03-27T20:52:51.371797Z"
       }
     },
     "first_my_pub": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 110,
-        "downloadCount30Days": 1,
+        "grantedPoints": 100,
+        "downloadCount30Days": 5,
         "lastUpdated": "2023-03-25T19:18:28.859528Z"
       },
       "github": {
@@ -351844,7 +352000,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 60,
-        "downloadCount30Days": 17,
+        "downloadCount30Days": 200,
         "lastUpdated": "2021-12-27T12:28:54.161039Z"
       },
       "github": {
@@ -351857,7 +352013,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 50,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 45,
         "lastUpdated": "2022-06-08T10:53:15.411794Z"
       },
       "github": {
@@ -351869,16 +352025,16 @@
     "first_pack": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 28,
+        "grantedPoints": 140,
+        "downloadCount30Days": 47,
         "lastUpdated": "2025-05-23T04:38:35.427137Z"
       }
     },
     "first_packag": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 130,
-        "downloadCount30Days": 27,
+        "grantedPoints": 120,
+        "downloadCount30Days": 44,
         "lastUpdated": "2024-02-26T21:38:00.554620Z"
       }
     },
@@ -351886,15 +352042,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 42,
         "lastUpdated": "2022-07-22T07:02:24.032975Z"
       }
     },
     "first_package_026": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 130,
-        "downloadCount30Days": 29,
+        "grantedPoints": 120,
+        "downloadCount30Days": 48,
         "lastUpdated": "2022-06-04T08:27:10.846685Z"
       }
     },
@@ -351902,15 +352058,15 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 110,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 48,
         "lastUpdated": "2022-06-04T08:39:19.384196Z"
       }
     },
     "first_package_fermion": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 130,
-        "downloadCount30Days": 29,
+        "grantedPoints": 120,
+        "downloadCount30Days": 43,
         "lastUpdated": "2024-11-28T10:14:07.433243Z"
       }
     },
@@ -351918,7 +352074,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 64,
         "lastUpdated": "2025-10-27T07:06:09.945024Z"
       }
     },
@@ -351926,36 +352082,36 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 24,
+        "downloadCount30Days": 66,
         "lastUpdated": "2019-01-16T03:54:20.291660Z"
       }
     },
     "first_plugin_jp": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 130,
-        "downloadCount30Days": 28,
+        "grantedPoints": 120,
+        "downloadCount30Days": 59,
         "lastUpdated": "2021-07-27T10:49:22.873458Z"
       },
       "github": {
         "slug": "luanpotter/audioplayers",
-        "starCount": 2144,
-        "forkCount": 894
+        "starCount": 2147,
+        "forkCount": 896
       }
     },
     "first_plugin_testt": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 33,
+        "grantedPoints": 140,
+        "downloadCount30Days": 52,
         "lastUpdated": "2024-10-16T08:17:42.187234Z"
       }
     },
     "first_run_kit": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 150,
-        "downloadCount30Days": 36,
+        "grantedPoints": 140,
+        "downloadCount30Days": 180,
         "lastUpdated": "2026-05-17T05:13:24.426502Z"
       },
       "github": {
@@ -351968,7 +352124,7 @@
       "pub": {
         "likeCount": 19,
         "grantedPoints": 40,
-        "downloadCount30Days": 36,
+        "downloadCount30Days": 79,
         "lastUpdated": "2019-07-25T18:14:34.243801Z"
       },
       "github": {
@@ -351981,7 +352137,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 75,
         "lastUpdated": "2020-06-26T12:11:06.103751Z"
       }
     },
@@ -351989,7 +352145,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 160,
-        "downloadCount30Days": 147,
+        "downloadCount30Days": 514,
         "lastUpdated": "2026-07-15T09:20:27.637705Z"
       },
       "github": {
@@ -352001,8 +352157,8 @@
     "firstflutterplugin": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 140,
-        "downloadCount30Days": 28,
+        "grantedPoints": 130,
+        "downloadCount30Days": 49,
         "lastUpdated": "2023-08-08T07:19:28.599256Z"
       },
       "github": {
@@ -352015,23 +352171,23 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 10,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 52,
         "lastUpdated": "2019-10-24T09:07:04.381352Z"
       }
     },
     "firstproject": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 1,
+        "grantedPoints": 120,
+        "downloadCount30Days": 8,
         "lastUpdated": "2024-12-26T09:59:27.223298Z"
       }
     },
     "firstsplashscreenview": {
       "pub": {
         "likeCount": 4,
-        "grantedPoints": 160,
-        "downloadCount30Days": 70,
+        "grantedPoints": 150,
+        "downloadCount30Days": 192,
         "lastUpdated": "2026-07-29T18:49:46.448482Z"
       },
       "github": {
@@ -352044,7 +352200,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 60,
         "lastUpdated": "2022-11-16T19:31:06.088207Z"
       },
       "github": {
@@ -352057,20 +352213,20 @@
       "pub": {
         "likeCount": 66,
         "grantedPoints": 40,
-        "downloadCount30Days": 708,
+        "downloadCount30Days": 841,
         "lastUpdated": "2023-12-08T06:38:10.271405Z"
       },
       "github": {
         "slug": "alibaba/fish-redux",
-        "starCount": 7262,
-        "forkCount": 826
+        "starCount": 7247,
+        "forkCount": 825
       }
     },
     "fishbone": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 15,
-        "downloadCount30Days": 2,
+        "downloadCount30Days": 22,
         "lastUpdated": "2014-09-23T07:31:32.299310Z"
       },
       "github": {
@@ -352083,15 +352239,28 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 67,
         "lastUpdated": "2015-01-09T09:59:17.295460Z"
+      }
+    },
+    "fishjam_client": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 555,
+        "lastUpdated": "2026-12-03T12:04:54.401011Z"
+      },
+      "github": {
+        "slug": "fishjam-cloud/flutter-sdk",
+        "starCount": 0,
+        "forkCount": 0
       }
     },
     "fishpi": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 125,
-        "downloadCount30Days": 430,
+        "downloadCount30Days": 384,
         "lastUpdated": "2026-09-29T08:01:51.704403Z"
       },
       "github": {
@@ -352104,12 +352273,12 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 2,
+        "downloadCount30Days": 6,
         "lastUpdated": "2023-07-07T23:46:57.855856Z"
       },
       "github": {
         "slug": "alestiago/fisica",
-        "starCount": 2,
+        "starCount": 1,
         "forkCount": 0
       }
     },
@@ -352117,7 +352286,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 40,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 58,
         "lastUpdated": "2021-02-05T03:38:56.485814Z"
       },
       "github": {
@@ -352130,7 +352299,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 149,
         "lastUpdated": "2026-01-16T23:59:28.090440Z"
       },
       "github": {
@@ -352142,8 +352311,8 @@
     "fit_curve": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 135,
-        "downloadCount30Days": 43,
+        "grantedPoints": 125,
+        "downloadCount30Days": 141,
         "lastUpdated": "2021-08-04T11:11:31.432128Z"
       },
       "github": {
@@ -352156,8 +352325,8 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 467,
-        "lastUpdated": "2026-10-11T21:39:13.802280Z"
+        "downloadCount30Days": 521,
+        "lastUpdated": "2026-12-08T09:16:56.322028Z"
       },
       "github": {
         "slug": "glandais/fit-dart-sdk",
@@ -352169,7 +352338,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 37,
+        "downloadCount30Days": 47,
         "lastUpdated": "2026-07-23T06:02:37.305482Z"
       },
       "github": {
@@ -352181,8 +352350,8 @@
     "fit_hive": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 29,
+        "grantedPoints": 120,
+        "downloadCount30Days": 71,
         "lastUpdated": "2025-09-13T20:56:49.914939Z"
       },
       "github": {
@@ -352195,7 +352364,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 75,
         "lastUpdated": "2018-06-05T03:31:52.114740Z"
       },
       "github": {
@@ -352208,20 +352377,20 @@
       "pub": {
         "likeCount": 43,
         "grantedPoints": 40,
-        "downloadCount30Days": 63,
+        "downloadCount30Days": 204,
         "lastUpdated": "2020-06-14T00:42:19.940612Z"
       },
       "github": {
         "slug": "krokyze/fitkit",
         "starCount": 98,
-        "forkCount": 71
+        "forkCount": 70
       }
     },
     "fit_or_scale": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 150,
-        "downloadCount30Days": 2,
+        "downloadCount30Days": 13,
         "lastUpdated": "2022-06-08T11:18:29.828617Z"
       },
       "github": {
@@ -352234,7 +352403,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 125,
-        "downloadCount30Days": 66,
+        "downloadCount30Days": 288,
         "lastUpdated": "2022-02-17T07:36:17.803287Z"
       },
       "github": {
@@ -352243,24 +352412,50 @@
         "forkCount": 5
       }
     },
+    "fit_scale": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 305,
+        "lastUpdated": "2026-11-27T05:17:08.561790Z"
+      },
+      "github": {
+        "slug": "arahimli/fit_scale",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fit_scale_lint": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 185,
+        "lastUpdated": "2026-11-27T05:18:26.713059Z"
+      },
+      "github": {
+        "slug": "arahimli/fit_scale_lint",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
     "fit_sdk": {
       "pub": {
-        "likeCount": 3,
-        "grantedPoints": 140,
-        "downloadCount30Days": 3381,
+        "likeCount": 4,
+        "grantedPoints": 130,
+        "downloadCount30Days": 4238,
         "lastUpdated": "2026-02-08T12:50:50.543394Z"
       },
       "github": {
         "slug": "floatinghotpot/dart_fit_sdk",
-        "starCount": 0,
+        "starCount": 1,
         "forkCount": 2
       }
     },
     "fit_shared_preferences": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 130,
-        "downloadCount30Days": 26,
+        "grantedPoints": 110,
+        "downloadCount30Days": 46,
         "lastUpdated": "2025-07-16T11:49:49.433281Z"
       }
     },
@@ -352268,7 +352463,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 115,
-        "downloadCount30Days": 61,
+        "downloadCount30Days": 224,
         "lastUpdated": "2023-06-12T06:54:32.459987Z"
       },
       "github": {
@@ -352281,8 +352476,8 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 160,
-        "downloadCount30Days": 189,
-        "lastUpdated": "2026-09-06T16:50:12.166308Z"
+        "downloadCount30Days": 186,
+        "lastUpdated": "2026-11-04T07:49:31.193419Z"
       },
       "github": {
         "slug": "devShakib015/flutter_packages",
@@ -352294,7 +352489,7 @@
       "pub": {
         "likeCount": 15,
         "grantedPoints": 130,
-        "downloadCount30Days": 6345,
+        "downloadCount30Days": 8006,
         "lastUpdated": "2022-11-08T14:23:31.291998Z"
       }
     },
@@ -352302,7 +352497,7 @@
       "pub": {
         "likeCount": 8,
         "grantedPoints": 160,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 166,
         "lastUpdated": "2025-09-02T16:57:58.443103Z"
       },
       "github": {
@@ -352311,24 +352506,50 @@
         "forkCount": 0
       }
     },
+    "fita_sh": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 150,
+        "downloadCount30Days": 94,
+        "lastUpdated": "2026-12-21T00:23:03.519959Z"
+      },
+      "github": {
+        "slug": "Transmuta/fita-sdk",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fita_sh_logging": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 140,
+        "downloadCount30Days": 86,
+        "lastUpdated": "2026-12-21T00:23:23.618325Z"
+      },
+      "github": {
+        "slug": "Transmuta/fita-sdk",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
     "fitbit_air": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 295,
-        "lastUpdated": "2026-10-25T07:21:41.651246Z"
+        "downloadCount30Days": 570,
+        "lastUpdated": "2026-12-22T08:25:23.791515Z"
       },
       "github": {
         "slug": "ThoreKoritzius/fitbit-air",
-        "starCount": 2,
-        "forkCount": 1
+        "starCount": 55,
+        "forkCount": 12
       }
     },
     "fitbito": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 125,
-        "downloadCount30Days": 31,
+        "grantedPoints": 115,
+        "downloadCount30Days": 76,
         "lastUpdated": "2023-07-17T15:36:38.047952Z"
       }
     },
@@ -352336,7 +352557,7 @@
       "pub": {
         "likeCount": 17,
         "grantedPoints": 130,
-        "downloadCount30Days": 590,
+        "downloadCount30Days": 395,
         "lastUpdated": "2025-07-12T12:55:16.225460Z"
       },
       "github": {
@@ -352345,24 +352566,37 @@
         "forkCount": 30
       }
     },
+    "fitgrid_plus": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 150,
+        "downloadCount30Days": 1086,
+        "lastUpdated": "2026-12-29T21:16:17.255637Z"
+      },
+      "github": {
+        "slug": "lschaffer/fitgrid_plus",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
     "fitgrid_table": {
       "pub": {
         "likeCount": 8,
-        "grantedPoints": 160,
-        "downloadCount30Days": 628,
+        "grantedPoints": 150,
+        "downloadCount30Days": 219,
         "lastUpdated": "2026-10-14T19:45:25.506916Z"
       },
       "github": {
         "slug": "Amodh2022/fitgrid",
-        "starCount": 2,
+        "starCount": 3,
         "forkCount": 1
       }
     },
     "fitness": {
       "pub": {
         "likeCount": 29,
-        "grantedPoints": 140,
-        "downloadCount30Days": 44,
+        "grantedPoints": 130,
+        "downloadCount30Days": 109,
         "lastUpdated": "2021-05-17T07:38:14.759121Z"
       },
       "github": {
@@ -352374,8 +352608,8 @@
     "fitness_driven_api": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 125,
-        "downloadCount30Days": 32,
+        "grantedPoints": 115,
+        "downloadCount30Days": 89,
         "lastUpdated": "2021-07-31T19:30:21.486518Z"
       },
       "github": {
@@ -352388,7 +352622,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 35,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 91,
         "lastUpdated": "2024-05-03T11:14:26.900543Z"
       },
       "github": {
@@ -352401,7 +352635,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 78,
+        "downloadCount30Days": 172,
         "lastUpdated": "2026-05-21T21:54:51.410923Z"
       },
       "github": {
@@ -352414,7 +352648,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 161,
+        "downloadCount30Days": 130,
         "lastUpdated": "2026-10-12T16:28:21.047134Z"
       },
       "github": {
@@ -352427,7 +352661,7 @@
       "pub": {
         "likeCount": 16,
         "grantedPoints": 140,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 94,
         "lastUpdated": "2025-10-11T20:51:58.770627Z"
       },
       "github": {
@@ -352440,8 +352674,8 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 160,
-        "downloadCount30Days": 97,
-        "lastUpdated": "2025-04-08T11:41:18.702468Z"
+        "downloadCount30Days": 165,
+        "lastUpdated": "2026-11-23T23:52:58.598654Z"
       },
       "github": {
         "slug": "wahahachan/fitted_scale",
@@ -352453,7 +352687,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 125,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 139,
         "lastUpdated": "2023-04-06T07:36:11.908340Z"
       },
       "github": {
@@ -352465,8 +352699,8 @@
     "fitted_text": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 130,
-        "downloadCount30Days": 36,
+        "grantedPoints": 120,
+        "downloadCount30Days": 98,
         "lastUpdated": "2023-03-20T06:06:27.216357Z"
       },
       "github": {
@@ -352479,7 +352713,7 @@
       "pub": {
         "likeCount": 27,
         "grantedPoints": 70,
-        "downloadCount30Days": 45,
+        "downloadCount30Days": 173,
         "lastUpdated": "2021-03-06T23:29:55.164425Z"
       },
       "github": {
@@ -352492,7 +352726,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 152,
         "lastUpdated": "2019-07-09T07:08:07.712604Z"
       },
       "github": {
@@ -352504,8 +352738,8 @@
     "fittor": {
       "pub": {
         "likeCount": 9,
-        "grantedPoints": 160,
-        "downloadCount30Days": 112,
+        "grantedPoints": 140,
+        "downloadCount30Days": 530,
         "lastUpdated": "2025-06-10T12:33:56.448806Z"
       },
       "github": {
@@ -352514,12 +352748,20 @@
         "forkCount": 0
       }
     },
+    "fitv_freeimagetovideo": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 140,
+        "downloadCount30Days": 45,
+        "lastUpdated": "2026-10-30T09:12:00.613945Z"
+      }
+    },
     "fiuu_mobile_xdk_flutter": {
       "pub": {
         "likeCount": 8,
         "grantedPoints": 140,
-        "downloadCount30Days": 986,
-        "lastUpdated": "2026-10-05T09:05:13.992158Z"
+        "downloadCount30Days": 1805,
+        "lastUpdated": "2026-12-07T10:49:48.034590Z"
       },
       "github": {
         "slug": "FiuuPayment/Mobile-XDK-Fiuu_Flutter",
@@ -352530,8 +352772,8 @@
     "five_page_navigation": {
       "pub": {
         "likeCount": 5,
-        "grantedPoints": 160,
-        "downloadCount30Days": 124,
+        "grantedPoints": 150,
+        "downloadCount30Days": 296,
         "lastUpdated": "2026-10-20T11:36:13.650561Z"
       },
       "github": {
@@ -352544,7 +352786,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 125,
-        "downloadCount30Days": 81,
+        "downloadCount30Days": 214,
         "lastUpdated": "2025-10-01T02:13:49.625367Z"
       },
       "github": {
@@ -352557,7 +352799,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 20,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 45,
         "lastUpdated": "2020-03-09T07:26:44.100457Z"
       },
       "github": {
@@ -352569,8 +352811,8 @@
     "fiveesrd": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 31,
+        "grantedPoints": 140,
+        "downloadCount30Days": 114,
         "lastUpdated": "2025-11-19T13:20:42.135719Z"
       },
       "github": {
@@ -352583,7 +352825,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 52,
         "lastUpdated": "2025-11-19T13:19:52.233323Z"
       },
       "github": {
@@ -352595,8 +352837,8 @@
     "fiveesrd_datastore": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 26,
+        "grantedPoints": 130,
+        "downloadCount30Days": 53,
         "lastUpdated": "2025-11-19T13:20:27.757750Z"
       },
       "github": {
@@ -352609,7 +352851,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 54,
         "lastUpdated": "2025-11-19T13:19:31.359031Z"
       },
       "github": {
@@ -352621,8 +352863,8 @@
     "fivestar_support": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 32,
+        "grantedPoints": 140,
+        "downloadCount30Days": 136,
         "lastUpdated": "2026-02-01T22:00:37.265687Z"
       }
     },
@@ -352630,7 +352872,7 @@
       "pub": {
         "likeCount": 7,
         "grantedPoints": 30,
-        "downloadCount30Days": 2,
+        "downloadCount30Days": 45,
         "lastUpdated": "2020-12-21T18:08:39.304471Z"
       },
       "github": {
@@ -352642,8 +352884,8 @@
     "fix_flutter_deprecations": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 150,
-        "downloadCount30Days": 45,
+        "grantedPoints": 140,
+        "downloadCount30Days": 105,
         "lastUpdated": "2026-05-04T09:20:42.733703Z"
       },
       "github": {
@@ -352656,7 +352898,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 160,
-        "downloadCount30Days": 291,
+        "downloadCount30Days": 171,
         "lastUpdated": "2026-09-19T01:17:11.837677Z"
       },
       "github": {
@@ -352668,34 +352910,34 @@
     "fixed": {
       "pub": {
         "likeCount": 12,
-        "grantedPoints": 160,
-        "downloadCount30Days": 139437,
-        "lastUpdated": "2026-10-26T06:18:57.916431Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 154059,
+        "lastUpdated": "2026-12-27T21:57:34.599879Z"
       },
       "github": {
         "slug": "onepub-dev/fixed",
         "starCount": 12,
-        "forkCount": 7
+        "forkCount": 8
       }
     },
     "fixed_awesome_select": {
       "pub": {
         "likeCount": 5,
         "grantedPoints": 60,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 54,
         "lastUpdated": "2022-03-04T19:44:09.379258Z"
       },
       "github": {
         "slug": "akbarpulatov/flutter_smart_select",
-        "starCount": 46,
-        "forkCount": 54
+        "starCount": 45,
+        "forkCount": 53
       }
     },
     "fixed_collections": {
       "pub": {
         "likeCount": 7,
         "grantedPoints": 160,
-        "downloadCount30Days": 49,
+        "downloadCount30Days": 168,
         "lastUpdated": "2022-09-29T04:58:07.187444Z"
       },
       "github": {
@@ -352708,20 +352950,20 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 100,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 45,
         "lastUpdated": "2022-04-06T01:40:34.800452Z"
       },
       "github": {
         "slug": "Lukiya/flutter_onedrive",
         "starCount": 11,
-        "forkCount": 14
+        "forkCount": 15
       }
     },
     "fixed_line_view": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 443,
+        "grantedPoints": 130,
+        "downloadCount30Days": 85,
         "lastUpdated": "2026-10-06T01:37:26.056810Z"
       },
       "github": {
@@ -352734,7 +352976,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 75,
+        "downloadCount30Days": 159,
         "lastUpdated": "2025-09-22T13:28:38.461226Z"
       },
       "github": {
@@ -352747,7 +352989,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 87,
         "lastUpdated": "2026-05-05T09:47:12.483250Z"
       },
       "github": {
@@ -352760,7 +353002,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 42,
+        "downloadCount30Days": 48,
         "lastUpdated": "2026-02-04T07:08:36.813067Z"
       },
       "github": {
@@ -352772,29 +353014,29 @@
     "fixed_status_bottom_height": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 28,
+        "grantedPoints": 130,
+        "downloadCount30Days": 50,
         "lastUpdated": "2024-10-08T10:39:14.891456Z"
       }
     },
     "fixed_ticker": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 140,
-        "downloadCount30Days": 5396,
-        "lastUpdated": "2026-09-04T16:42:43.091355Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 30013,
+        "lastUpdated": "2026-11-28T00:46:16.252180Z"
       },
       "github": {
         "slug": "whynotmake-it/rivership",
-        "starCount": 133,
-        "forkCount": 17
+        "starCount": 139,
+        "forkCount": 20
       }
     },
     "fixed_width_underline_tab_indicator": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 155,
-        "downloadCount30Days": 27,
+        "grantedPoints": 145,
+        "downloadCount30Days": 51,
         "lastUpdated": "2025-11-28T17:05:24.553102Z"
       },
       "github": {
@@ -352807,12 +353049,12 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 120,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 44,
         "lastUpdated": "2024-05-01T11:15:02.933562Z"
       },
       "github": {
         "slug": "pingbird/dz3",
-        "starCount": 9,
+        "starCount": 8,
         "forkCount": 1
       }
     },
@@ -352820,7 +353062,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 130,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 46,
         "lastUpdated": "2025-01-20T07:39:58.072608Z"
       }
     },
@@ -352828,7 +353070,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 60,
+        "downloadCount30Days": 415,
         "lastUpdated": "2026-06-30T15:28:33.831670Z"
       },
       "github": {
@@ -352841,7 +353083,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 160,
-        "downloadCount30Days": 356,
+        "downloadCount30Days": 190,
         "lastUpdated": "2025-10-20T13:13:58.872251Z"
       },
       "github": {
@@ -352854,7 +353096,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 25,
+        "downloadCount30Days": 46,
         "lastUpdated": "2022-10-22T18:52:23.541571Z"
       },
       "github": {
@@ -352866,8 +353108,8 @@
     "fixit_core": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 160,
-        "downloadCount30Days": 34,
+        "grantedPoints": 150,
+        "downloadCount30Days": 78,
         "lastUpdated": "2026-07-05T06:03:53.061129Z"
       },
       "github": {
@@ -352879,8 +353121,8 @@
     "fixit_webview": {
       "pub": {
         "likeCount": 6,
-        "grantedPoints": 150,
-        "downloadCount30Days": 64,
+        "grantedPoints": 140,
+        "downloadCount30Days": 238,
         "lastUpdated": "2026-07-08T06:29:04.507011Z"
       },
       "github": {
@@ -352893,7 +353135,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 110,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 67,
         "lastUpdated": "2023-04-14T09:15:29.508502Z"
       },
       "github": {
@@ -352904,22 +353146,22 @@
     },
     "fixnum": {
       "pub": {
-        "likeCount": 69,
+        "likeCount": 70,
         "grantedPoints": 150,
-        "downloadCount30Days": 11338012,
+        "downloadCount30Days": 14994339,
         "lastUpdated": "2024-10-16T08:12:32.914801Z"
       },
       "github": {
         "slug": "dart-lang/core",
-        "starCount": 75,
-        "forkCount": 52
+        "starCount": 78,
+        "forkCount": 68
       }
     },
     "fixnum_csq": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 145,
-        "downloadCount30Days": 9388,
+        "grantedPoints": 135,
+        "downloadCount30Days": 6101,
         "lastUpdated": "2026-02-19T10:50:56.024881Z"
       },
       "github": {
@@ -352932,20 +353174,20 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 1657,
+        "downloadCount30Days": 3006,
         "lastUpdated": "2021-07-14T18:10:43.962006Z"
       },
       "github": {
         "slug": "dart-lang/fixnum",
         "starCount": 43,
-        "forkCount": 22
+        "forkCount": 21
       }
     },
     "fixpanel": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 25,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 61,
         "lastUpdated": "2020-08-31T06:21:21.534135Z"
       },
       "github": {
@@ -352958,7 +353200,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 0,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 58,
         "lastUpdated": "2024-11-21T18:11:57.598546Z"
       },
       "github": {
@@ -352971,7 +353213,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 10,
-        "downloadCount30Days": 24,
+        "downloadCount30Days": 38,
         "lastUpdated": "2020-07-17T06:28:40.015055Z"
       }
     },
@@ -352979,7 +353221,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 145,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 98,
         "lastUpdated": "2025-05-20T16:28:09.544528Z"
       },
       "github": {
@@ -352992,7 +353234,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 125,
-        "downloadCount30Days": 35,
+        "downloadCount30Days": 67,
         "lastUpdated": "2026-04-27T10:46:48.144199Z"
       },
       "github": {
@@ -353005,7 +353247,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 115,
-        "downloadCount30Days": 75,
+        "downloadCount30Days": 623,
         "lastUpdated": "2026-01-04T01:20:40.871340Z"
       }
     },
@@ -353013,20 +353255,20 @@
       "pub": {
         "likeCount": 24,
         "grantedPoints": 160,
-        "downloadCount30Days": 1869,
+        "downloadCount30Days": 1356,
         "lastUpdated": "2026-09-30T11:14:03.798848Z"
       },
       "github": {
         "slug": "fluttercandies/fjs",
-        "starCount": 114,
-        "forkCount": 18
+        "starCount": 116,
+        "forkCount": 17
       }
     },
     "fjs_engine": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 95,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 49,
         "lastUpdated": "2026-01-18T01:37:01.820277Z"
       }
     },
@@ -353034,7 +353276,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 125,
-        "downloadCount30Days": 35,
+        "downloadCount30Days": 72,
         "lastUpdated": "2021-03-23T06:12:37.934882Z"
       },
       "github": {
@@ -353046,8 +353288,8 @@
     "fk_booster": {
       "pub": {
         "likeCount": 6,
-        "grantedPoints": 150,
-        "downloadCount30Days": 29,
+        "grantedPoints": 140,
+        "downloadCount30Days": 75,
         "lastUpdated": "2026-01-20T00:51:43.635567Z"
       },
       "github": {
@@ -353060,7 +353302,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 35,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 84,
         "lastUpdated": "2021-03-30T01:30:06.865097Z"
       },
       "github": {
@@ -353073,7 +353315,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 115,
-        "downloadCount30Days": 66,
+        "downloadCount30Days": 234,
         "lastUpdated": "2021-11-09T07:07:35.173481Z"
       },
       "github": {
@@ -353086,7 +353328,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 150,
-        "downloadCount30Days": 178,
+        "downloadCount30Days": 193,
         "lastUpdated": "2022-02-28T02:47:36.907666Z"
       },
       "github": {
@@ -353099,20 +353341,20 @@
       "pub": {
         "likeCount": 44,
         "grantedPoints": 140,
-        "downloadCount30Days": 24792,
+        "downloadCount30Days": 36026,
         "lastUpdated": "2022-01-19T15:08:28.249114Z"
       },
       "github": {
         "slug": "flutter-fast-kit/fk_user_agent",
         "starCount": 10,
-        "forkCount": 92
+        "forkCount": 91
       }
     },
     "fk_user_agent_ohos": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 37,
+        "downloadCount30Days": 48,
         "lastUpdated": "2024-12-05T06:44:51.662580Z"
       }
     },
@@ -353120,7 +353362,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 45,
-        "downloadCount30Days": 44,
+        "downloadCount30Days": 181,
         "lastUpdated": "2022-01-21T02:59:42.648614Z"
       },
       "github": {
@@ -353133,7 +353375,7 @@
       "pub": {
         "likeCount": 24,
         "grantedPoints": 140,
-        "downloadCount30Days": 191,
+        "downloadCount30Days": 220,
         "lastUpdated": "2025-02-17T05:42:42.318713Z"
       },
       "github": {
@@ -353146,7 +353388,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 120,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 78,
         "lastUpdated": "2022-08-04T09:23:53.522538Z"
       },
       "github": {
@@ -353159,7 +353401,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 78,
         "lastUpdated": "2026-02-22T03:50:12.699538Z"
       },
       "github": {
@@ -353171,8 +353413,8 @@
     "fkernal": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 140,
-        "downloadCount30Days": 34,
+        "grantedPoints": 130,
+        "downloadCount30Days": 125,
         "lastUpdated": "2025-12-24T17:52:42.219966Z"
       },
       "github": {
@@ -353185,8 +353427,8 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 160,
-        "downloadCount30Days": 315,
-        "lastUpdated": "2026-09-21T10:38:34.333043Z"
+        "downloadCount30Days": 347,
+        "lastUpdated": "2026-12-28T07:47:59.055867Z"
       },
       "github": {
         "slug": "hamzaali265/fkit-cli",
@@ -353198,7 +353440,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 49,
         "lastUpdated": "2026-03-26T13:31:10.806086Z"
       }
     },
@@ -353206,7 +353448,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 100,
-        "downloadCount30Days": 36,
+        "downloadCount30Days": 117,
         "lastUpdated": "2025-01-09T10:21:04.281694Z"
       }
     },
@@ -353214,7 +353456,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 50,
         "lastUpdated": "2025-09-13T09:34:54.367285Z"
       },
       "github": {
@@ -353227,7 +353469,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 105,
-        "downloadCount30Days": 42,
+        "downloadCount30Days": 212,
         "lastUpdated": "2023-03-10T08:47:16.233536Z"
       },
       "github": {
@@ -353240,7 +353482,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 130,
-        "downloadCount30Days": 55,
+        "downloadCount30Days": 69,
         "lastUpdated": "2026-10-21T23:59:33.222798Z"
       },
       "github": {
@@ -353253,7 +353495,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 44,
+        "downloadCount30Days": 164,
         "lastUpdated": "2024-05-15T12:47:10.235341Z"
       },
       "github": {
@@ -353265,26 +353507,26 @@
     "fl_aliyun_number_auth": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 135,
-        "downloadCount30Days": 63,
+        "grantedPoints": 125,
+        "downloadCount30Days": 327,
         "lastUpdated": "2026-05-06T04:13:56.520405Z"
       },
       "github": {
         "slug": "Wayaer/fl_aliyun_number_auth",
         "starCount": 3,
-        "forkCount": 1
+        "forkCount": 0
       }
     },
     "fl_amap": {
       "pub": {
         "likeCount": 13,
-        "grantedPoints": 140,
-        "downloadCount30Days": 330,
+        "grantedPoints": 130,
+        "downloadCount30Days": 867,
         "lastUpdated": "2026-05-06T08:35:19.723412Z"
       },
       "github": {
         "slug": "Wayaer/fl_amap",
-        "starCount": 33,
+        "starCount": 32,
         "forkCount": 13
       }
     },
@@ -353292,7 +353534,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 50,
         "lastUpdated": "2024-03-20T02:50:11.838997Z"
       },
       "github": {
@@ -353305,7 +353547,7 @@
       "pub": {
         "likeCount": 73,
         "grantedPoints": 130,
-        "downloadCount30Days": 192,
+        "downloadCount30Days": 554,
         "lastUpdated": "2024-04-11T08:31:41.817529Z"
       },
       "github": {
@@ -353318,7 +353560,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 30,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 197,
         "lastUpdated": "2020-12-30T07:22:40.200910Z"
       },
       "github": {
@@ -353331,7 +353573,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 150,
-        "downloadCount30Days": 44,
+        "downloadCount30Days": 243,
         "lastUpdated": "2026-04-02T11:13:49.492441Z"
       },
       "github": {
@@ -353344,8 +353586,8 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 142,
-        "lastUpdated": "2026-01-30T11:39:59.095423Z"
+        "downloadCount30Days": 453,
+        "lastUpdated": "2026-10-27T13:22:48.864016Z"
       },
       "github": {
         "slug": "Wayaer/fl_assets_picker",
@@ -353357,7 +353599,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 40,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 65,
         "lastUpdated": "2020-07-16T07:33:39.943136Z"
       },
       "github": {
@@ -353370,7 +353612,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 150,
-        "downloadCount30Days": 5,
+        "downloadCount30Days": 125,
         "lastUpdated": "2022-10-31T07:29:40.890508Z"
       },
       "github": {
@@ -353383,7 +353625,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 79,
         "lastUpdated": "2022-11-02T07:26:10.851157Z"
       },
       "github": {
@@ -353396,7 +353638,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 43,
         "lastUpdated": "2023-02-17T23:30:36.633441Z"
       },
       "github": {
@@ -353408,8 +353650,8 @@
     "fl_border_gradient": {
       "pub": {
         "likeCount": 3,
-        "grantedPoints": 160,
-        "downloadCount30Days": 46,
+        "grantedPoints": 150,
+        "downloadCount30Days": 112,
         "lastUpdated": "2026-05-08T09:46:02.513663Z"
       },
       "github": {
@@ -353422,7 +353664,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 67,
         "lastUpdated": "2025-05-19T20:03:21.100144Z"
       },
       "github": {
@@ -353434,9 +353676,9 @@
     "fl_camera": {
       "pub": {
         "likeCount": 6,
-        "grantedPoints": 150,
-        "downloadCount30Days": 332,
-        "lastUpdated": "2026-05-06T09:20:51.179892Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 630,
+        "lastUpdated": "2026-10-29T10:58:37.843275Z"
       },
       "github": {
         "slug": "Wayaer/fl_mlkit",
@@ -353448,7 +353690,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 315,
+        "downloadCount30Days": 334,
         "lastUpdated": "2026-10-26T14:21:49.299415Z"
       },
       "github": {
@@ -353461,7 +353703,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 150,
-        "downloadCount30Days": 1426,
+        "downloadCount30Days": 313,
         "lastUpdated": "2024-06-03T04:25:54.421665Z"
       },
       "github": {
@@ -353472,22 +353714,22 @@
     },
     "fl_chart": {
       "pub": {
-        "likeCount": 7200,
-        "grantedPoints": 160,
-        "downloadCount30Days": 2117876,
-        "lastUpdated": "2026-10-21T15:12:20.745941Z"
+        "likeCount": 7219,
+        "grantedPoints": 150,
+        "downloadCount30Days": 2629810,
+        "lastUpdated": "2026-11-27T23:57:39.410340Z"
       },
       "github": {
         "slug": "imaNNeo/fl_chart",
-        "starCount": 7591,
-        "forkCount": 1969
+        "starCount": 7599,
+        "forkCount": 1978
       }
     },
     "fl_chart_barchart_mirror": {
       "pub": {
         "likeCount": 6,
         "grantedPoints": 95,
-        "downloadCount30Days": 6,
+        "downloadCount30Days": 48,
         "lastUpdated": "2022-07-03T10:08:44.001886Z"
       },
       "github": {
@@ -353500,20 +353742,20 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 130,
-        "downloadCount30Days": 52,
+        "downloadCount30Days": 56,
         "lastUpdated": "2025-04-09T06:47:43.441982Z"
       },
       "github": {
         "slug": "imaNNeo/fl_chart",
-        "starCount": 7591,
-        "forkCount": 1969
+        "starCount": 7599,
+        "forkCount": 1978
       }
     },
     "fl_cloud_storage": {
       "pub": {
         "likeCount": 13,
         "grantedPoints": 120,
-        "downloadCount30Days": 139,
+        "downloadCount30Days": 765,
         "lastUpdated": "2026-02-23T18:23:24.628770Z"
       },
       "github": {
@@ -353526,7 +353768,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 86,
         "lastUpdated": "2024-05-26T13:44:45.866126Z"
       }
     },
@@ -353534,7 +353776,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 130,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 53,
         "lastUpdated": "2024-05-19T15:19:42.076733Z"
       }
     },
@@ -353542,21 +353784,21 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 140,
-        "downloadCount30Days": 44,
+        "downloadCount30Days": 113,
         "lastUpdated": "2023-12-07T06:06:06.591392Z"
       },
       "github": {
         "slug": "Wayaer/fl_command",
-        "starCount": 6,
-        "forkCount": 3
+        "starCount": 5,
+        "forkCount": 2
       }
     },
     "fl_common_lint": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 150,
-        "downloadCount30Days": 198,
-        "lastUpdated": "2026-08-29T20:11:16.710306Z"
+        "downloadCount30Days": 609,
+        "lastUpdated": "2026-12-08T06:38:47.520155Z"
       },
       "github": {
         "slug": "vanyasem/fl-common-lint",
@@ -353567,8 +353809,8 @@
     "fl_core_kit": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 35,
+        "grantedPoints": 150,
+        "downloadCount30Days": 52,
         "lastUpdated": "2026-07-20T09:28:35.738709Z"
       },
       "github": {
@@ -353580,8 +353822,8 @@
     "fl_core_log": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 32,
+        "grantedPoints": 150,
+        "downloadCount30Days": 56,
         "lastUpdated": "2026-07-18T12:51:28.269200Z"
       },
       "github": {
@@ -353593,8 +353835,8 @@
     "fl_core_provider": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 87,
+        "grantedPoints": 140,
+        "downloadCount30Days": 124,
         "lastUpdated": "2026-08-19T10:10:49.243498Z"
       },
       "github": {
@@ -353606,8 +353848,8 @@
     "fl_core_third": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 37,
+        "grantedPoints": 140,
+        "downloadCount30Days": 79,
         "lastUpdated": "2026-07-20T04:31:51.637284Z"
       },
       "github": {
@@ -353619,34 +353861,34 @@
     "fl_country_code_picker": {
       "pub": {
         "likeCount": 117,
-        "grantedPoints": 160,
-        "downloadCount30Days": 585,
+        "grantedPoints": 150,
+        "downloadCount30Days": 464,
         "lastUpdated": "2023-12-08T15:30:04.233409Z"
       },
       "github": {
         "slug": "fernan542/fl_country_code_picker",
         "starCount": 21,
-        "forkCount": 42
+        "forkCount": 43
       }
     },
     "fl_country_code_picker_nic": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 120,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 97,
         "lastUpdated": "2023-05-31T01:36:50.320800Z"
       },
       "github": {
         "slug": "fernan542/fl_country_code_picker",
         "starCount": 21,
-        "forkCount": 42
+        "forkCount": 43
       }
     },
     "fl_country_code_picker_weebi": {
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 38,
+        "downloadCount30Days": 130,
         "lastUpdated": "2025-10-23T19:26:00.676128Z"
       },
       "github": {
@@ -353659,7 +353901,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 160,
-        "downloadCount30Days": 541,
+        "downloadCount30Days": 109,
         "lastUpdated": "2026-10-11T00:19:48.984236Z"
       },
       "github": {
@@ -353671,8 +353913,8 @@
     "fl_custom_image_view": {
       "pub": {
         "likeCount": 7,
-        "grantedPoints": 150,
-        "downloadCount30Days": 32,
+        "grantedPoints": 140,
+        "downloadCount30Days": 81,
         "lastUpdated": "2026-02-03T08:25:10.271429Z"
       },
       "github": {
@@ -353684,8 +353926,8 @@
     "fl_dial_code_picker": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 33,
+        "grantedPoints": 150,
+        "downloadCount30Days": 90,
         "lastUpdated": "2026-06-29T12:21:10.433493Z"
       },
       "github": {
@@ -353697,8 +353939,8 @@
     "fl_dio": {
       "pub": {
         "likeCount": 3,
-        "grantedPoints": 160,
-        "downloadCount30Days": 67,
+        "grantedPoints": 150,
+        "downloadCount30Days": 468,
         "lastUpdated": "2026-10-26T03:48:58.078651Z"
       },
       "github": {
@@ -353707,11 +353949,24 @@
         "forkCount": 0
       }
     },
+    "fl_doc_viewer": {
+      "pub": {
+        "likeCount": 1,
+        "grantedPoints": 160,
+        "downloadCount30Days": 89,
+        "lastUpdated": "2026-12-28T02:58:36.089948Z"
+      },
+      "github": {
+        "slug": "seapeak233/fl_doc_viewer",
+        "starCount": 4,
+        "forkCount": 0
+      }
+    },
     "fl_download": {
       "pub": {
         "likeCount": 4,
         "grantedPoints": 45,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 77,
         "lastUpdated": "2023-08-09T11:04:20.849846Z"
       },
       "github": {
@@ -353723,8 +353978,8 @@
     "fl_downloader": {
       "pub": {
         "likeCount": 14,
-        "grantedPoints": 160,
-        "downloadCount30Days": 1123,
+        "grantedPoints": 150,
+        "downloadCount30Days": 2748,
         "lastUpdated": "2026-07-09T02:12:12.265349Z"
       },
       "github": {
@@ -353737,7 +353992,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 105,
-        "downloadCount30Days": 36,
+        "downloadCount30Days": 177,
         "lastUpdated": "2023-03-20T08:49:17.662565Z"
       },
       "github": {
@@ -353750,15 +354005,15 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 135,
-        "downloadCount30Days": 56,
+        "downloadCount30Days": 136,
         "lastUpdated": "2025-06-26T07:06:34.215900Z"
       }
     },
     "fl_echarts": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 150,
-        "downloadCount30Days": 89,
+        "grantedPoints": 140,
+        "downloadCount30Days": 127,
         "lastUpdated": "2026-03-19T13:03:32.487974Z"
       },
       "github": {
@@ -353771,7 +354026,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 42,
+        "downloadCount30Days": 93,
         "lastUpdated": "2026-06-18T04:14:06.825774Z"
       },
       "github": {
@@ -353783,9 +354038,9 @@
     "fl_extended": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 155,
-        "downloadCount30Days": 119,
-        "lastUpdated": "2026-10-25T15:14:52.814944Z"
+        "grantedPoints": 145,
+        "downloadCount30Days": 825,
+        "lastUpdated": "2026-10-28T14:34:53.564726Z"
       },
       "github": {
         "slug": "Wayaer/fl_extended",
@@ -353797,7 +354052,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 120,
-        "downloadCount30Days": 38,
+        "downloadCount30Days": 79,
         "lastUpdated": "2025-08-10T08:39:20.319216Z"
       },
       "github": {
@@ -353810,7 +354065,7 @@
       "pub": {
         "likeCount": 9,
         "grantedPoints": 40,
-        "downloadCount30Days": 52,
+        "downloadCount30Days": 314,
         "lastUpdated": "2025-07-16T03:49:15.205703Z"
       },
       "github": {
@@ -353823,7 +354078,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 150,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 92,
         "lastUpdated": "2024-02-26T11:31:29.863190Z"
       },
       "github": {
@@ -353836,7 +354091,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 58,
         "lastUpdated": "2020-11-13T14:33:52.205328Z"
       }
     },
@@ -353844,7 +354099,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 150,
-        "downloadCount30Days": 3,
+        "downloadCount30Days": 7,
         "lastUpdated": "2022-12-20T09:34:01.057336Z"
       },
       "github": {
@@ -353856,8 +354111,8 @@
     "fl_heatmap": {
       "pub": {
         "likeCount": 56,
-        "grantedPoints": 160,
-        "downloadCount30Days": 3611,
+        "grantedPoints": 150,
+        "downloadCount30Days": 1230,
         "lastUpdated": "2025-10-26T11:46:13.991086Z"
       },
       "github": {
@@ -353870,7 +354125,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 40,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 74,
         "lastUpdated": "2020-10-26T13:59:27.526196Z"
       },
       "github": {
@@ -353882,8 +354137,8 @@
     "fl_hover": {
       "pub": {
         "likeCount": 5,
-        "grantedPoints": 160,
-        "downloadCount30Days": 53,
+        "grantedPoints": 150,
+        "downloadCount30Days": 212,
         "lastUpdated": "2025-11-13T08:38:22.875925Z"
       },
       "github": {
@@ -353896,7 +354151,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 53,
+        "downloadCount30Days": 155,
         "lastUpdated": "2025-05-27T05:17:04.476756Z"
       }
     },
@@ -353904,7 +354159,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 125,
-        "downloadCount30Days": 65,
+        "downloadCount30Days": 171,
         "lastUpdated": "2023-06-14T12:57:58.985306Z"
       },
       "github": {
@@ -353916,9 +354171,9 @@
     "fl_image_picker": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 160,
-        "downloadCount30Days": 50,
-        "lastUpdated": "2025-08-24T09:07:45.226101Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 303,
+        "lastUpdated": "2026-10-27T13:22:59.266576Z"
       },
       "github": {
         "slug": "Wayaer/fl_assets_picker",
@@ -353930,7 +354185,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 100,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 85,
         "lastUpdated": "2026-05-07T02:57:24.469838Z"
       },
       "github": {
@@ -353943,7 +354198,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 140,
-        "downloadCount30Days": 75,
+        "downloadCount30Days": 487,
         "lastUpdated": "2025-05-26T14:24:38.753243Z"
       },
       "github": {
@@ -353956,7 +354211,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 51,
+        "downloadCount30Days": 351,
         "lastUpdated": "2025-05-26T14:24:50.394573Z"
       },
       "github": {
@@ -353969,7 +354224,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 43,
+        "downloadCount30Days": 223,
         "lastUpdated": "2025-05-26T14:24:58.811421Z"
       },
       "github": {
@@ -353982,7 +354237,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 130,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 90,
         "lastUpdated": "2022-07-28T03:03:21.074833Z"
       },
       "github": {
@@ -353994,8 +354249,8 @@
     "fl_k_chart": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 150,
-        "downloadCount30Days": 83,
+        "grantedPoints": 130,
+        "downloadCount30Days": 51,
         "lastUpdated": "2026-08-13T06:12:21.132295Z"
       },
       "github": {
@@ -354008,7 +354263,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 70,
-        "downloadCount30Days": 42,
+        "downloadCount30Days": 118,
         "lastUpdated": "2023-11-10T03:24:10.109691Z"
       },
       "github": {
@@ -354021,20 +354276,20 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 45,
-        "downloadCount30Days": 35,
+        "downloadCount30Days": 92,
         "lastUpdated": "2024-04-05T23:22:52.649065Z"
       },
       "github": {
         "slug": "gomgom/flutter_language_pickers",
         "starCount": 7,
-        "forkCount": 38
+        "forkCount": 39
       }
     },
     "fl_linux_window_manager": {
       "pub": {
         "likeCount": 9,
-        "grantedPoints": 160,
-        "downloadCount30Days": 50,
+        "grantedPoints": 150,
+        "downloadCount30Days": 98,
         "lastUpdated": "2025-02-16T03:18:25.457708Z"
       },
       "github": {
@@ -354046,8 +354301,8 @@
     "fl_list_wheel": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 160,
-        "downloadCount30Days": 48,
+        "grantedPoints": 150,
+        "downloadCount30Days": 126,
         "lastUpdated": "2026-10-26T09:47:56.486755Z"
       },
       "github": {
@@ -354060,7 +354315,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 30,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 234,
         "lastUpdated": "2020-12-09T08:39:08.784262Z"
       },
       "github": {
@@ -354073,7 +354328,7 @@
       "pub": {
         "likeCount": 49,
         "grantedPoints": 150,
-        "downloadCount30Days": 5547,
+        "downloadCount30Days": 5972,
         "lastUpdated": "2024-11-13T08:51:41.297996Z"
       },
       "github": {
@@ -354086,7 +354341,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 5294,
+        "downloadCount30Days": 5806,
         "lastUpdated": "2024-11-04T09:28:10.836100Z"
       },
       "github": {
@@ -354099,7 +354354,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 5271,
+        "downloadCount30Days": 5848,
         "lastUpdated": "2024-11-13T08:37:40.389740Z"
       },
       "github": {
@@ -354111,8 +354366,8 @@
     "fl_magnetic": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 35,
+        "grantedPoints": 140,
+        "downloadCount30Days": 71,
         "lastUpdated": "2025-12-16T05:46:22.703820Z"
       },
       "github": {
@@ -354125,7 +354380,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 26,
+        "downloadCount30Days": 50,
         "lastUpdated": "2025-06-03T13:10:56.352141Z"
       },
       "github": {
@@ -354137,9 +354392,9 @@
     "fl_mlkit_identify_language": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 49,
-        "lastUpdated": "2026-05-06T09:25:47.304316Z"
+        "grantedPoints": 145,
+        "downloadCount30Days": 256,
+        "lastUpdated": "2026-10-29T10:59:12.751980Z"
       },
       "github": {
         "slug": "Wayaer/fl_mlkit",
@@ -354150,9 +354405,9 @@
     "fl_mlkit_scanning": {
       "pub": {
         "likeCount": 6,
-        "grantedPoints": 150,
-        "downloadCount30Days": 313,
-        "lastUpdated": "2026-05-06T09:30:07.622519Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 518,
+        "lastUpdated": "2026-10-29T10:59:30.904338Z"
       },
       "github": {
         "slug": "Wayaer/fl_mlkit",
@@ -354163,9 +354418,9 @@
     "fl_mlkit_text_recognize": {
       "pub": {
         "likeCount": 10,
-        "grantedPoints": 150,
-        "downloadCount30Days": 76,
-        "lastUpdated": "2026-05-06T09:33:17.870705Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 331,
+        "lastUpdated": "2026-10-29T10:59:33.162663Z"
       },
       "github": {
         "slug": "Wayaer/fl_mlkit",
@@ -354176,9 +354431,9 @@
     "fl_mlkit_translate_text": {
       "pub": {
         "likeCount": 10,
-        "grantedPoints": 150,
-        "downloadCount30Days": 46,
-        "lastUpdated": "2026-05-06T09:42:41.955585Z"
+        "grantedPoints": 145,
+        "downloadCount30Days": 312,
+        "lastUpdated": "2026-10-29T10:59:40.350085Z"
       },
       "github": {
         "slug": "Wayaer/fl_mlkit",
@@ -354186,11 +354441,24 @@
         "forkCount": 3
       }
     },
+    "fl_multi_engine": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 94,
+        "lastUpdated": "2026-11-01T11:30:28.560605Z"
+      },
+      "github": {
+        "slug": "Wayaer/fl_pip",
+        "starCount": 51,
+        "forkCount": 27
+      }
+    },
     "fl_music_xml_parser": {
       "pub": {
         "likeCount": 2,
         "grantedPoints": 110,
-        "downloadCount30Days": 30,
+        "downloadCount30Days": 47,
         "lastUpdated": "2024-08-06T06:17:35.933872Z"
       },
       "github": {
@@ -354203,7 +354471,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 130,
-        "downloadCount30Days": 60,
+        "downloadCount30Days": 248,
         "lastUpdated": "2025-05-25T14:21:13.381567Z"
       },
       "github": {
@@ -354212,37 +354480,50 @@
         "forkCount": 0
       }
     },
+    "fl_network_inspector": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 281,
+        "lastUpdated": "2026-12-15T17:42:05.748504Z"
+      },
+      "github": {
+        "slug": "Dhaval-Chandegara/fl_network_inspector",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
     "fl_nodes": {
       "pub": {
         "likeCount": 61,
         "grantedPoints": 130,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 186,
         "lastUpdated": "2025-10-04T10:45:06.731229Z"
       },
       "github": {
         "slug": "WilliamKarolDiCioccio/fl_nodes",
-        "starCount": 192,
-        "forkCount": 39
+        "starCount": 188,
+        "forkCount": 40
       }
     },
     "fl_nodes_v2": {
       "pub": {
         "likeCount": 5,
-        "grantedPoints": 160,
-        "downloadCount30Days": 783,
-        "lastUpdated": "2026-10-21T11:43:43.039123Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 302,
+        "lastUpdated": "2026-10-28T16:41:07.136028Z"
       },
       "github": {
         "slug": "ConnectingTheDots-DCWK/fl_nodes_v2",
-        "starCount": 9,
+        "starCount": 10,
         "forkCount": 3
       }
     },
     "fl_observable": {
       "pub": {
         "likeCount": 7,
-        "grantedPoints": 140,
-        "downloadCount30Days": 98,
+        "grantedPoints": 130,
+        "downloadCount30Days": 196,
         "lastUpdated": "2024-12-09T10:20:53.007817Z"
       },
       "github": {
@@ -354255,24 +354536,24 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 125,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 96,
         "lastUpdated": "2023-06-15T06:05:38.950798Z"
       }
     },
     "fl_openpay": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 42,
+        "grantedPoints": 140,
+        "downloadCount30Days": 60,
         "lastUpdated": "2026-02-26T18:30:13.810555Z"
       }
     },
     "fl_page_lifecycle": {
       "pub": {
-        "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 244,
-        "lastUpdated": "2026-09-16T07:49:40.262594Z"
+        "likeCount": 1,
+        "grantedPoints": 150,
+        "downloadCount30Days": 601,
+        "lastUpdated": "2026-12-01T07:46:10.939280Z"
       },
       "github": {
         "slug": "LqDeveloper/fl_page_lifecycle",
@@ -354284,7 +354565,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 160,
-        "downloadCount30Days": 245,
+        "downloadCount30Days": 48,
         "lastUpdated": "2026-09-18T03:46:55.838517Z"
       },
       "github": {
@@ -354297,7 +354578,7 @@
       "pub": {
         "likeCount": 27,
         "grantedPoints": 125,
-        "downloadCount30Days": 298,
+        "downloadCount30Days": 632,
         "lastUpdated": "2025-05-21T08:30:00.630746Z"
       },
       "github": {
@@ -354309,13 +354590,13 @@
     "fl_panel": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 150,
-        "downloadCount30Days": 488,
+        "grantedPoints": 140,
+        "downloadCount30Days": 134,
         "lastUpdated": "2026-10-03T10:44:46.294630Z"
       },
       "github": {
         "slug": "WilliamKarolDiCioccio/fl_panel",
-        "starCount": 1,
+        "starCount": 2,
         "forkCount": 0
       }
     },
@@ -354323,7 +354604,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 40,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 78,
         "lastUpdated": "2019-12-09T13:56:14.265622Z"
       },
       "github": {
@@ -354332,11 +354613,219 @@
         "forkCount": 0
       }
     },
+    "fl_pi": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 52,
+        "lastUpdated": "2026-12-31T18:30:34.949633Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_base": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 129,
+        "lastUpdated": "2026-12-30T03:36:51.270265Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_calendar": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 130,
+        "downloadCount30Days": 60,
+        "lastUpdated": "2026-12-28T09:09:05.937608Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_command": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 109,
+        "lastUpdated": "2026-12-30T03:38:01.031366Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_data_display": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 106,
+        "lastUpdated": "2026-12-30T03:37:41.752792Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_data_entry": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 124,
+        "lastUpdated": "2026-12-30T03:37:02.677563Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_editor": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 70,
+        "downloadCount30Days": 56,
+        "lastUpdated": "2026-12-28T09:07:22.490660Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_feedback": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 54,
+        "lastUpdated": "2026-12-30T03:37:21.709969Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_geo": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 53,
+        "lastUpdated": "2026-12-31T18:30:21.313069Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_navigation": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 122,
+        "lastUpdated": "2026-12-30T03:37:12.327140Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_otp_input": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 130,
+        "downloadCount30Days": 56,
+        "lastUpdated": "2026-12-28T09:07:26.842428Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_rate": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 130,
+        "downloadCount30Days": 57,
+        "lastUpdated": "2026-12-28T09:07:30.585256Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_schedule": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 130,
+        "downloadCount30Days": 60,
+        "lastUpdated": "2026-12-28T09:09:27.133382Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_tour": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 110,
+        "lastUpdated": "2026-12-30T03:37:31.136005Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_transfer": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 53,
+        "lastUpdated": "2026-12-30T03:38:10.359482Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
+    "fl_pi_watermark": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 120,
+        "downloadCount30Days": 60,
+        "lastUpdated": "2026-12-28T09:09:36.854555Z"
+      },
+      "github": {
+        "slug": "thanhtung1010/fl-pi",
+        "starCount": 0,
+        "forkCount": 0
+      }
+    },
     "fl_pin_code": {
       "pub": {
         "likeCount": 5,
         "grantedPoints": 150,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 187,
         "lastUpdated": "2021-03-16T09:23:44.229796Z"
       },
       "github": {
@@ -354349,8 +354838,8 @@
       "pub": {
         "likeCount": 58,
         "grantedPoints": 150,
-        "downloadCount30Days": 406,
-        "lastUpdated": "2026-05-06T08:42:52.369318Z"
+        "downloadCount30Days": 449,
+        "lastUpdated": "2026-11-02T12:43:34.482182Z"
       },
       "github": {
         "slug": "Wayaer/fl_pip",
@@ -354362,8 +354851,8 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 160,
-        "downloadCount30Days": 187,
-        "lastUpdated": "2026-10-09T08:18:12.070404Z"
+        "downloadCount30Days": 134,
+        "lastUpdated": "2026-11-13T11:34:17.679900Z"
       },
       "github": {
         "slug": "kishormainali/fl_place_autocomplete",
@@ -354375,8 +354864,8 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 133,
-        "lastUpdated": "2026-10-09T04:21:49.425503Z"
+        "downloadCount30Days": 111,
+        "lastUpdated": "2026-11-13T11:31:31.740120Z"
       },
       "github": {
         "slug": "kishormainali/fl_place_autocomplete",
@@ -354388,8 +354877,8 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 134,
-        "lastUpdated": "2026-10-09T04:21:44.675248Z"
+        "downloadCount30Days": 104,
+        "lastUpdated": "2026-11-13T11:31:29.343327Z"
       },
       "github": {
         "slug": "kishormainali/fl_place_autocomplete",
@@ -354400,9 +354889,9 @@
     "fl_place_autocomplete_platform_interface": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 132,
-        "lastUpdated": "2026-10-09T04:20:43.128935Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 84,
+        "lastUpdated": "2026-11-13T11:28:28.450402Z"
       },
       "github": {
         "slug": "kishormainali/fl_place_autocomplete",
@@ -354414,8 +354903,8 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 128,
-        "lastUpdated": "2026-10-09T04:21:41.904482Z"
+        "downloadCount30Days": 97,
+        "lastUpdated": "2026-11-13T11:31:23.552102Z"
       },
       "github": {
         "slug": "kishormainali/fl_place_autocomplete",
@@ -354427,7 +354916,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 49,
         "lastUpdated": "2024-03-28T16:09:34.177392Z"
       },
       "github": {
@@ -354439,8 +354928,8 @@
     "fl_pretty_charts": {
       "pub": {
         "likeCount": 4,
-        "grantedPoints": 160,
-        "downloadCount30Days": 131,
+        "grantedPoints": 150,
+        "downloadCount30Days": 362,
         "lastUpdated": "2026-06-07T03:41:54.913097Z"
       },
       "github": {
@@ -354453,15 +354942,28 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 92,
         "lastUpdated": "2020-03-09T09:59:45.544611Z"
+      }
+    },
+    "fl_push_notifications": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 160,
+        "downloadCount30Days": 551,
+        "lastUpdated": "2026-12-06T11:24:17.528423Z"
+      },
+      "github": {
+        "slug": "kishormainali/fl_push_notifications",
+        "starCount": 0,
+        "forkCount": 0
       }
     },
     "fl_qr_generation": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 140,
-        "downloadCount30Days": 27,
+        "grantedPoints": 120,
+        "downloadCount30Days": 44,
         "lastUpdated": "2024-02-21T15:59:02.648500Z"
       },
       "github": {
@@ -354474,7 +354976,7 @@
       "pub": {
         "likeCount": 38,
         "grantedPoints": 130,
-        "downloadCount30Days": 361,
+        "downloadCount30Days": 348,
         "lastUpdated": "2024-06-02T13:48:51.792157Z"
       },
       "github": {
@@ -354487,7 +354989,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 110,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 112,
         "lastUpdated": "2024-06-02T13:49:07.198952Z"
       }
     },
@@ -354495,7 +354997,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 110,
-        "downloadCount30Days": 68,
+        "downloadCount30Days": 134,
         "lastUpdated": "2024-06-02T13:49:02.670056Z"
       },
       "github": {
@@ -354508,7 +355010,7 @@
       "pub": {
         "likeCount": 6,
         "grantedPoints": 120,
-        "downloadCount30Days": 308,
+        "downloadCount30Days": 334,
         "lastUpdated": "2024-06-02T13:48:57.511139Z"
       },
       "github": {
@@ -354521,7 +355023,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 30,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 74,
         "lastUpdated": "2020-06-10T09:08:43.850577Z"
       },
       "github": {
@@ -354534,7 +355036,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 3,
+        "downloadCount30Days": 45,
         "lastUpdated": "2023-02-09T06:48:24.392553Z"
       },
       "github": {
@@ -354546,8 +355048,8 @@
     "fl_recorder": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 150,
-        "downloadCount30Days": 39,
+        "grantedPoints": 130,
+        "downloadCount30Days": 250,
         "lastUpdated": "2026-05-06T09:07:01.922240Z"
       },
       "github": {
@@ -354560,7 +355062,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 32,
+        "downloadCount30Days": 60,
         "lastUpdated": "2021-11-08T10:28:29.478209Z"
       },
       "github": {
@@ -354573,7 +355075,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 130,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 107,
         "lastUpdated": "2023-02-03T07:05:03.210561Z"
       },
       "github": {
@@ -354585,8 +355087,8 @@
     "fl_responsive_ui": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 130,
-        "downloadCount30Days": 28,
+        "grantedPoints": 120,
+        "downloadCount30Days": 60,
         "lastUpdated": "2021-06-02T06:44:25.507370Z"
       },
       "github": {
@@ -354599,7 +355101,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 110,
-        "downloadCount30Days": 34,
+        "downloadCount30Days": 106,
         "lastUpdated": "2023-03-24T09:56:22.124230Z"
       }
     },
@@ -354607,7 +355109,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 150,
-        "downloadCount30Days": 45,
+        "downloadCount30Days": 109,
         "lastUpdated": "2022-01-31T08:30:50.796209Z"
       },
       "github": {
@@ -354619,9 +355121,9 @@
     "fl_scroll_view": {
       "pub": {
         "likeCount": 3,
-        "grantedPoints": 160,
-        "downloadCount30Days": 86,
-        "lastUpdated": "2026-10-25T12:58:17.211094Z"
+        "grantedPoints": 150,
+        "downloadCount30Days": 244,
+        "lastUpdated": "2026-11-04T06:58:30.360537Z"
       },
       "github": {
         "slug": "Wayaer/fl_scroll_view",
@@ -354633,42 +355135,42 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 150,
-        "downloadCount30Days": 33,
+        "downloadCount30Days": 84,
         "lastUpdated": "2025-02-04T16:28:32.999667Z"
       }
     },
     "fl_select": {
       "pub": {
-        "likeCount": 2,
-        "grantedPoints": 150,
-        "downloadCount30Days": 244,
-        "lastUpdated": "2026-10-09T07:56:54.108441Z"
+        "likeCount": 3,
+        "grantedPoints": 160,
+        "downloadCount30Days": 343,
+        "lastUpdated": "2026-10-29T06:23:20.265678Z"
       },
       "github": {
         "slug": "amlzq/fl_select",
-        "starCount": 0,
-        "forkCount": 0
+        "starCount": 1,
+        "forkCount": 1
       }
     },
     "fl_select_genui": {
       "pub": {
         "likeCount": 1,
         "grantedPoints": 150,
-        "downloadCount30Days": 575,
-        "lastUpdated": "2026-10-09T08:32:15.339129Z"
+        "downloadCount30Days": 213,
+        "lastUpdated": "2026-11-17T04:21:03.666011Z"
       },
       "github": {
         "slug": "amlzq/fl_select",
-        "starCount": 0,
-        "forkCount": 0
+        "starCount": 1,
+        "forkCount": 1
       }
     },
     "fl_shared_link": {
       "pub": {
         "likeCount": 4,
-        "grantedPoints": 150,
-        "downloadCount30Days": 134,
-        "lastUpdated": "2026-05-06T04:02:50.439551Z"
+        "grantedPoints": 160,
+        "downloadCount30Days": 341,
+        "lastUpdated": "2026-10-27T08:13:50.296386Z"
       },
       "github": {
         "slug": "Wayaer/fl_shared_link",
@@ -354680,15 +355182,15 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 50,
-        "downloadCount30Days": 45,
+        "downloadCount30Days": 168,
         "lastUpdated": "2024-08-31T03:31:56.332896Z"
       }
     },
     "fl_smart_http": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 160,
-        "downloadCount30Days": 33,
+        "grantedPoints": 150,
+        "downloadCount30Days": 73,
         "lastUpdated": "2026-03-29T06:24:33.694224Z"
       },
       "github": {
@@ -354700,8 +355202,8 @@
     "fl_state_lifecycle": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 178,
+        "grantedPoints": 150,
+        "downloadCount30Days": 110,
         "lastUpdated": "2026-09-06T12:57:38.510962Z"
       },
       "github": {
@@ -354714,7 +355216,7 @@
       "pub": {
         "likeCount": 4,
         "grantedPoints": 40,
-        "downloadCount30Days": 29,
+        "downloadCount30Days": 73,
         "lastUpdated": "2020-09-23T12:24:53.727456Z"
       },
       "github": {
@@ -354727,7 +355229,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 30,
-        "downloadCount30Days": 4,
+        "downloadCount30Days": 22,
         "lastUpdated": "2020-09-17T10:51:11.970600Z"
       },
       "github": {
@@ -354740,7 +355242,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 140,
-        "downloadCount30Days": 28,
+        "downloadCount30Days": 38,
         "lastUpdated": "2024-08-18T06:24:32.733939Z"
       }
     },
@@ -354748,7 +355250,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 30,
-        "downloadCount30Days": 31,
+        "downloadCount30Days": 96,
         "lastUpdated": "2020-11-13T11:44:48.499946Z"
       },
       "github": {
@@ -354760,8 +355262,8 @@
     "fl_three_state_switch": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 150,
-        "downloadCount30Days": 47,
+        "grantedPoints": 140,
+        "downloadCount30Days": 49,
         "lastUpdated": "2022-08-05T16:34:33.435012Z"
       },
       "github": {
@@ -354774,7 +355276,7 @@
       "pub": {
         "likeCount": 27,
         "grantedPoints": 150,
-        "downloadCount30Days": 919,
+        "downloadCount30Days": 521,
         "lastUpdated": "2023-08-25T11:53:56.052379Z"
       },
       "github": {
@@ -354787,7 +355289,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 140,
-        "downloadCount30Days": 68,
+        "downloadCount30Days": 102,
         "lastUpdated": "2024-05-08T09:16:50.916038Z"
       },
       "github": {
@@ -354799,8 +355301,8 @@
     "fl_ui_config": {
       "pub": {
         "likeCount": 2,
-        "grantedPoints": 160,
-        "downloadCount30Days": 783,
+        "grantedPoints": 150,
+        "downloadCount30Days": 1150,
         "lastUpdated": "2026-01-05T14:52:12.403755Z"
       },
       "github": {
@@ -354813,7 +355315,7 @@
       "pub": {
         "likeCount": 18,
         "grantedPoints": 140,
-        "downloadCount30Days": 134,
+        "downloadCount30Days": 878,
         "lastUpdated": "2026-05-06T08:55:32.932682Z"
       },
       "github": {
@@ -354826,7 +355328,7 @@
       "pub": {
         "likeCount": 2,
         "grantedPoints": 140,
-        "downloadCount30Days": 54,
+        "downloadCount30Days": 506,
         "lastUpdated": "2026-05-06T08:59:20.726817Z"
       },
       "github": {
@@ -354839,7 +355341,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 150,
-        "downloadCount30Days": 58,
+        "downloadCount30Days": 477,
         "lastUpdated": "2026-05-06T09:02:21.576547Z"
       },
       "github": {
@@ -354852,7 +355354,7 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 25,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 194,
         "lastUpdated": "2021-02-03T06:50:40.023002Z"
       },
       "github": {
@@ -354865,16 +355367,29 @@
       "pub": {
         "likeCount": 0,
         "grantedPoints": 20,
-        "downloadCount30Days": 27,
+        "downloadCount30Days": 53,
         "lastUpdated": "2020-03-12T01:51:27.096893Z"
       }
     },
     "fl_updater": {
       "pub": {
         "likeCount": 0,
-        "grantedPoints": 160,
-        "downloadCount30Days": 107,
-        "lastUpdated": "2026-08-20T16:05:07.685455Z"
+        "grantedPoints": 140,
+        "downloadCount30Days": 124,
+        "lastUpdated": "2026-11-23T09:13:22.691359Z"
+      },
+      "github": {
+        "slug": "kishormainali/fl_updater",
+        "starCount": 1,
+        "forkCount": 0
+      }
+    },
+    "fl_updater_firebase": {
+      "pub": {
+        "likeCount": 0,
+        "grantedPoints": 130,
+        "downloadCount30Days": 64,
+        "lastUpdated": "2026-11-23T09:04:02.020113Z"
       },
       "github": {
         "slug": "kishormainali/fl_updater",
@@ -354886,7 +355401,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 150,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 102,
         "lastUpdated": "2025-02-22T08:06:26.863937Z"
       },
       "github": {
@@ -354899,7 +355414,7 @@
       "pub": {
         "likeCount": 9,
         "grantedPoints": 140,
-        "downloadCount30Days": 93,
+        "downloadCount30Days": 442,
         "lastUpdated": "2026-10-26T10:21:40.112322Z"
       },
       "github": {
@@ -354912,7 +355427,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 140,
-        "downloadCount30Days": 62,
+        "downloadCount30Days": 409,
         "lastUpdated": "2024-10-10T06:00:16.126495Z"
       },
       "github": {
@@ -354925,7 +355440,7 @@
       "pub": {
         "likeCount": 1,
         "grantedPoints": 155,
-        "downloadCount30Days": 42,
+        "downloadCount30Days": 261,
         "lastUpdated": "2026-10-26T13:48:44.889745Z"
       },
       "github": {
@@ -354938,7 +355453,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 160,
-        "downloadCount30Days": 175,
+        "downloadCount30Days": 105,
         "lastUpdated": "2026-09-05T12:52:49.955583Z"
       },
       "github": {
@@ -354951,7 +355466,7 @@
       "pub": {
         "likeCount": 5,
         "grantedPoints": 150,
-        "downloadCount30Days": 48,
+        "downloadCount30Days": 128,
         "lastUpdated": "2024-06-15T07:07:35.810983Z"
       },
       "github": {
@@ -354964,7 +355479,7 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 140,
-        "downloadCount30Days": 41,
+        "downloadCount30Days": 308,
         "lastUpdated": "2026-02-22T17:17:54.617231Z"
       },
       "github": {
@@ -354976,21 +355491,21 @@
     "flag": {
       "pub": {
         "likeCount": 164,
-        "grantedPoints": 160,
-        "downloadCount30Days": 49154,
+        "grantedPoints": 150,
+        "downloadCount30Days": 52123,
         "lastUpdated": "2026-10-13T03:02:55.726959Z"
       },
       "github": {
         "slug": "LunaGao/flag_flutter",
-        "starCount": 66,
-        "forkCount": 62
+        "starCount": 67,
+        "forkCount": 61
       }
     },
     "flag_feature": {
       "pub": {
         "likeCount": 10,
         "grantedPoints": 140,
-        "downloadCount30Days": 39,
+        "downloadCount30Days": 91,
         "lastUpdated": "2024-03-04T13:17:38.430358Z"
       },
       "github": {
@@ -355002,8 +355517,8 @@
     "flag_override_panel": {
       "pub": {
         "likeCount": 1,
-        "grantedPoints": 160,
-        "downloadCount30Days": 202,
+        "grantedPoints": 150,
+        "downloadCount30Days": 68,
         "lastUpdated": "2026-09-12T20:36:23.354058Z"
       },
       "github": {
@@ -355015,8 +355530,8 @@
     "flag_plus": {
       "pub": {
         "likeCount": 4,
-        "grantedPoints": 160,
-        "downloadCount30Days": 39,
+        "grantedPoints": 150,
+        "downloadCount30Days": 106,
         "lastUpdated": "2026-01-22T17:25:05.481549Z"
       },
       "github": {
@@ -355029,8 +355544,8 @@
       "pub": {
         "likeCount": 3,
         "grantedPoints": 160,
-        "downloadCount30Days": 4309,
-        "lastUpdated": "2024-12-15T18:15:51.914901Z"
+        "downloadCount30Days": 5753,
+        "lastUpdated": "2026-11-15T21:36:20.738042Z"
       },
       "github": {
         "slug": "maelchiotti/flag_secure",
@@ -1146781,7 +1147296,7 @@
     }
   },
   "lastUpdate": {
-    "endIndex": 29700,
-    "date": "2026-12-31T22:56:22.851694Z"
+    "endIndex": 30200,
+    "date": "2027-01-01T04:33:26.736166Z"
   }
 }
